@@ -1,0 +1,1375 @@
+{\rtf1\ansi\ansicpg1252\uc1 \deff28\deflang3082\deflangfe3082{\fonttbl{\f0\froman\fcharset0\fprq2{\*\panose 02020603050405020304}Times New Roman;}{\f2\fmodern\fcharset0\fprq1{\*\panose 02070309020205020404}Courier New;}
+{\f3\froman\fcharset2\fprq2{\*\panose 05050102010706020507}Symbol;}{\f14\fnil\fcharset2\fprq2{\*\panose 05000000000000000000}Wingdings;}{\f28\fswiss\fcharset0\fprq2{\*\panose 020b0604030504040204}Verdana;}
+{\f29\froman\fcharset0\fprq2{\*\panose 02040602050305030304}Book Antiqua;}{\f40\froman\fcharset238\fprq2 Times New Roman CE;}{\f41\froman\fcharset204\fprq2 Times New Roman Cyr;}{\f43\froman\fcharset161\fprq2 Times New Roman Greek;}
+{\f44\froman\fcharset162\fprq2 Times New Roman Tur;}{\f45\froman\fcharset177\fprq2 Times New Roman (Hebrew);}{\f46\froman\fcharset178\fprq2 Times New Roman (Arabic);}{\f47\froman\fcharset186\fprq2 Times New Roman Baltic;}
+{\f56\fmodern\fcharset238\fprq1 Courier New CE;}{\f57\fmodern\fcharset204\fprq1 Courier New Cyr;}{\f59\fmodern\fcharset161\fprq1 Courier New Greek;}{\f60\fmodern\fcharset162\fprq1 Courier New Tur;}{\f61\fmodern\fcharset177\fprq1 Courier New (Hebrew);}
+{\f62\fmodern\fcharset178\fprq1 Courier New (Arabic);}{\f63\fmodern\fcharset186\fprq1 Courier New Baltic;}{\f264\fswiss\fcharset238\fprq2 Verdana CE;}{\f265\fswiss\fcharset204\fprq2 Verdana Cyr;}{\f267\fswiss\fcharset161\fprq2 Verdana Greek;}
+{\f268\fswiss\fcharset162\fprq2 Verdana Tur;}{\f271\fswiss\fcharset186\fprq2 Verdana Baltic;}{\f272\froman\fcharset238\fprq2 Book Antiqua CE;}{\f273\froman\fcharset204\fprq2 Book Antiqua Cyr;}{\f275\froman\fcharset161\fprq2 Book Antiqua Greek;}
+{\f276\froman\fcharset162\fprq2 Book Antiqua Tur;}{\f279\froman\fcharset186\fprq2 Book Antiqua Baltic;}}{\colortbl;\red0\green0\blue0;\red0\green0\blue255;\red0\green255\blue255;\red0\green255\blue0;\red255\green0\blue255;\red255\green0\blue0;
+\red255\green255\blue0;\red255\green255\blue255;\red0\green0\blue128;\red0\green128\blue128;\red0\green128\blue0;\red128\green0\blue128;\red128\green0\blue0;\red128\green128\blue0;\red128\green128\blue128;\red192\green192\blue192;}{\stylesheet{
+\qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 \snext0 Normal;}{\s1\qc \li0\ri0\sa240\keepn\nowidctlpar\faauto\outlinelevel0\rin0\lin0\itap0 
+\b\f29\fs28\lang3082\langfe3082\kerning32\cgrid\langnp3082\langfenp3082 \sbasedon0 \snext0 heading 1;}{\s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 
+\sbasedon0 \snext0 heading 2;}{\*\cs10 \additive Default Paragraph Font;}{\s15\qj \li0\ri0\nowidctlpar\tqc\tx4252\tqr\tx8504\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 \sbasedon0 \snext15 header;}{
+\s16\qj \li0\ri0\nowidctlpar\tqc\tx4252\tqr\tx8504\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 \sbasedon0 \snext16 footer;}{\s17\qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 
+\f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 \sbasedon0 \snext0 \sautoupd toc 1;}{\s18\qj \fi-240\li240\ri0\nowidctlpar\faauto\rin0\lin240\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 \sbasedon0 \snext0 \sautoupd 
+index 1;}{\s19\qj \li240\ri0\nowidctlpar\faauto\rin0\lin240\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 \sbasedon0 \snext0 \sautoupd toc 2;}{\*\cs20 \additive \ul\cf2 \sbasedon10 Hyperlink;}}{\*\listtable
+{\list\listtemplateid2044879170\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat0\levelspace0\levelindent0{\leveltext\leveltemplateid1355561518\'01\'97;}{\levelnumbers;}\loch\af28\hich\af28\dbch\af0\chbrdr
+\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li720\jclisttab\tx720 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981955\'01o;}{\levelnumbers;}\f2
+\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li1440\jclisttab\tx1440 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981957
+\'01\u-3929 ?;}{\levelnumbers;}\f14\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li2160\jclisttab\tx2160 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext
+\leveltemplateid201981953\'01\u-3913 ?;}{\levelnumbers;}\f3\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li2880\jclisttab\tx2880 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0
+\levelindent0{\leveltext\leveltemplateid201981955\'01o;}{\levelnumbers;}\f2\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li3600\jclisttab\tx3600 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1
+\levelspace0\levelindent0{\leveltext\leveltemplateid201981957\'01\u-3929 ?;}{\levelnumbers;}\f14\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li4320\jclisttab\tx4320 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0
+\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981953\'01\u-3913 ?;}{\levelnumbers;}\f3\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li5040\jclisttab\tx5040 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0
+\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981955\'01o;}{\levelnumbers;}\f2\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li5760\jclisttab\tx5760 }{\listlevel\levelnfc23\levelnfcn23\leveljc0
+\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981957\'01\u-3929 ?;}{\levelnumbers;}\f14\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li6480\jclisttab\tx6480 }{\listname 
+;}\listid1155226387}{\list\listtemplateid-1701684530\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat0\levelspace0\levelindent0{\leveltext\leveltemplateid1955610176\'01\'97;}{\levelnumbers;}
+\loch\af28\hich\af28\dbch\af0\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li720\jclisttab\tx720 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext
+\leveltemplateid201981955\'01o;}{\levelnumbers;}\f2\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li1440\jclisttab\tx1440 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0
+{\leveltext\leveltemplateid201981957\'01\u-3929 ?;}{\levelnumbers;}\f14\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li2160\jclisttab\tx2160 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1
+\levelspace0\levelindent0{\leveltext\leveltemplateid201981953\'01\u-3913 ?;}{\levelnumbers;}\f3\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li2880\jclisttab\tx2880 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0
+\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981955\'01o;}{\levelnumbers;}\f2\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li3600\jclisttab\tx3600 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0
+\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981957\'01\u-3929 ?;}{\levelnumbers;}\f14\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li4320\jclisttab\tx4320 }{\listlevel\levelnfc23\levelnfcn23
+\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981953\'01\u-3913 ?;}{\levelnumbers;}\f3\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li5040\jclisttab\tx5040 }{\listlevel
+\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981955\'01o;}{\levelnumbers;}\f2\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li5760\jclisttab\tx5760 }
+{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981957\'01\u-3929 ?;}{\levelnumbers;}\f14\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li6480
+\jclisttab\tx6480 }{\listname ;}\listid1195727690}{\list\listtemplateid135539268\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat0\levelspace0\levelindent0{\leveltext\leveltemplateid-710783066
+\'01\'97;}{\levelnumbers;}\loch\af28\hich\af28\dbch\af0\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li720\jclisttab\tx720 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0
+{\leveltext\leveltemplateid201981955\'01o;}{\levelnumbers;}\f2\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li1440\jclisttab\tx1440 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0
+\levelindent0{\leveltext\leveltemplateid201981957\'01\u-3929 ?;}{\levelnumbers;}\f14\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li2160\jclisttab\tx2160 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0
+\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981953\'01\u-3913 ?;}{\levelnumbers;}\f3\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li2880\jclisttab\tx2880 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0
+\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981955\'01o;}{\levelnumbers;}\f2\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li3600\jclisttab\tx3600 }{\listlevel\levelnfc23\levelnfcn23\leveljc0
+\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981957\'01\u-3929 ?;}{\levelnumbers;}\f14\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li4320\jclisttab\tx4320 }{\listlevel\levelnfc23
+\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981953\'01\u-3913 ?;}{\levelnumbers;}\f3\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li5040\jclisttab\tx5040 }
+{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981955\'01o;}{\levelnumbers;}\f2\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li5760
+\jclisttab\tx5760 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981957\'01\u-3929 ?;}{\levelnumbers;}\f14\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 
+\fi-360\li6480\jclisttab\tx6480 }{\listname ;}\listid1408843797}{\list\listtemplateid1297259896\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat4\levelspace0\levelindent0{\leveltext\leveltemplateid-2072236976
+\'01\u-3913 ?;}{\levelnumbers;}\loch\af3\hich\af3\dbch\af0\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li720\jclisttab\tx720 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0
+{\leveltext\leveltemplateid201981955\'01o;}{\levelnumbers;}\f2\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li1440\jclisttab\tx1440 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0
+\levelindent0{\leveltext\leveltemplateid201981957\'01\u-3929 ?;}{\levelnumbers;}\f14\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li2160\jclisttab\tx2160 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0
+\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981953\'01\u-3913 ?;}{\levelnumbers;}\f3\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li2880\jclisttab\tx2880 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0
+\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981955\'01o;}{\levelnumbers;}\f2\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li3600\jclisttab\tx3600 }{\listlevel\levelnfc23\levelnfcn23\leveljc0
+\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981957\'01\u-3929 ?;}{\levelnumbers;}\f14\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li4320\jclisttab\tx4320 }{\listlevel\levelnfc23
+\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981953\'01\u-3913 ?;}{\levelnumbers;}\f3\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li5040\jclisttab\tx5040 }
+{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981955\'01o;}{\levelnumbers;}\f2\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li5760
+\jclisttab\tx5760 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981957\'01\u-3929 ?;}{\levelnumbers;}\f14\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 
+\fi-360\li6480\jclisttab\tx6480 }{\listname ;}\listid1467237975}{\list\listtemplateid934417528\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat0\levelspace0\levelindent0{\leveltext\leveltemplateid1655342352
+\'01\'97;}{\levelnumbers;}\loch\af28\hich\af28\dbch\af0\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li720\jclisttab\tx720 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0
+{\leveltext\leveltemplateid201981955\'01o;}{\levelnumbers;}\f2\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li1440\jclisttab\tx1440 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0
+\levelindent0{\leveltext\leveltemplateid201981957\'01\u-3929 ?;}{\levelnumbers;}\f14\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li2160\jclisttab\tx2160 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0
+\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981953\'01\u-3913 ?;}{\levelnumbers;}\f3\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li2880\jclisttab\tx2880 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0
+\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981955\'01o;}{\levelnumbers;}\f2\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li3600\jclisttab\tx3600 }{\listlevel\levelnfc23\levelnfcn23\leveljc0
+\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981957\'01\u-3929 ?;}{\levelnumbers;}\f14\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li4320\jclisttab\tx4320 }{\listlevel\levelnfc23
+\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981953\'01\u-3913 ?;}{\levelnumbers;}\f3\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li5040\jclisttab\tx5040 }
+{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981955\'01o;}{\levelnumbers;}\f2\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li5760
+\jclisttab\tx5760 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981957\'01\u-3929 ?;}{\levelnumbers;}\f14\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 
+\fi-360\li6480\jclisttab\tx6480 }{\listname ;}\listid1971785385}{\list\listtemplateid-944207488\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat0\levelspace0\levelindent0{\leveltext\leveltemplateid799422464
+\'01\'97;}{\levelnumbers;}\loch\af28\hich\af28\dbch\af0\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li720\jclisttab\tx720 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0
+{\leveltext\leveltemplateid201981955\'01o;}{\levelnumbers;}\f2\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li1440\jclisttab\tx1440 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0
+\levelindent0{\leveltext\leveltemplateid201981957\'01\u-3929 ?;}{\levelnumbers;}\f14\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li2160\jclisttab\tx2160 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0
+\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981953\'01\u-3913 ?;}{\levelnumbers;}\f3\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li2880\jclisttab\tx2880 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0
+\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981955\'01o;}{\levelnumbers;}\f2\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li3600\jclisttab\tx3600 }{\listlevel\levelnfc23\levelnfcn23\leveljc0
+\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981957\'01\u-3929 ?;}{\levelnumbers;}\f14\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li4320\jclisttab\tx4320 }{\listlevel\levelnfc23
+\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981953\'01\u-3913 ?;}{\levelnumbers;}\f3\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li5040\jclisttab\tx5040 }
+{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981955\'01o;}{\levelnumbers;}\f2\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 \fi-360\li5760
+\jclisttab\tx5760 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid201981957\'01\u-3929 ?;}{\levelnumbers;}\f14\chbrdr\brdrnone\brdrcf1 \chshdng0\chcfpat1\chcbpat1\fbias0 
+\fi-360\li6480\jclisttab\tx6480 }{\listname ;}\listid1987588483}}{\*\listoverridetable{\listoverride\listid1971785385\listoverridecount0\ls1}{\listoverride\listid1408843797\listoverridecount0\ls2}{\listoverride\listid1987588483\listoverridecount0\ls3}
+{\listoverride\listid1155226387\listoverridecount0\ls4}{\listoverride\listid1195727690\listoverridecount0\ls5}{\listoverride\listid1467237975\listoverridecount0\ls6}}{\*\revtbl {Unknown;}}{\info{\title Cocina vegetariana}{\author kamparina}{\operator Equipo-1}
+{\creatim\yr2004\mo10\dy30\hr23\min26}{\revtim\yr2004\mo10\dy30\hr23\min27}{\version3}{\edmins2}{\nofpages39}{\nofwords8446}{\nofchars-32766}{\*\company http://biblioteca.d2g.com}{\nofcharsws0}{\vern8249}}
+\paperw11909\paperh16834\margl1701\margr1701\margt1418\margb1418 \widowctrl\ftnbj\aenddoc\hyphhotz425\noxlattoyen\expshrtn\noultrlspc\dntblnsbdb\nospaceforul\hyphcaps0\horzdoc\dghspace120\dgvspace120\dghorigin1701\dgvorigin1984\dghshow0\dgvshow3
+\jcompress\viewkind1\viewscale100\nolnhtadjtbl \fet0{\*\ftnsep \pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\chftnsep 
+\par }}{\*\ftnsepc \pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\chftnsepc 
+\par }}{\*\aftnsep \pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\chftnsep 
+\par }}{\*\aftnsepc \pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\chftnsepc 
+\par }}\sectd \psz9\sbknone\linex0\titlepg\sectdefaultcl {\*\pnseclvl1\pnucrm\pnstart1\pnindent720\pnhang{\pntxta .}}{\*\pnseclvl2\pnucltr\pnstart1\pnindent720\pnhang{\pntxta .}}{\*\pnseclvl3\pndec\pnstart1\pnindent720\pnhang{\pntxta .}}{\*\pnseclvl4
+\pnlcltr\pnstart1\pnindent720\pnhang{\pntxta )}}{\*\pnseclvl5\pndec\pnstart1\pnindent720\pnhang{\pntxtb (}{\pntxta )}}{\*\pnseclvl6\pnlcltr\pnstart1\pnindent720\pnhang{\pntxtb (}{\pntxta )}}{\*\pnseclvl7\pnlcrm\pnstart1\pnindent720\pnhang{\pntxtb (}
+{\pntxta )}}{\*\pnseclvl8\pnlcltr\pnstart1\pnindent720\pnhang{\pntxtb (}{\pntxta )}}{\*\pnseclvl9\pnlcrm\pnstart1\pnindent720\pnhang{\pntxtb (}{\pntxta )}}\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 
+\f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par }\pard \qc \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\f29\fs48\lang1034\langfe3082\langnp1034 Cocina vegetariana
+\par 
+\par Xabier Argui\'f1az
+\par \page }{\lang1034\langfe3082\langnp1034 
+\par }\pard \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 
+\par }\pard\plain \s1\qc \li0\ri0\sa240\keepn\nowidctlpar\faauto\outlinelevel0\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\kerning32\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032919}CONSEJOS PR\'c1
+CTICOS SOBRE LA COCINA VEGETARIANA}{{\*\bkmkend _Toc86032919}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 El ser humano es omn\'edvoro, es decir, que come pr\'e1
+cticamente de todo, y, en cierta forma, lo necesita para su desarrollo f\'edsico y para fortalecer su organismo y proteger su salud.}{
+\par }{\lang1034\langfe3082\langnp1034 Muchos mam\'edferos son cien por cien vegetarianos; otros, como los monos y los gorilas (los m\'e1s cercanos al hombre), comen vegetales, insectos y gusanos; y otros m\'e1s, como los c\'e1nidos y los felinos, comen, b\'e1
+sicamente, carne.}{
+\par }{\lang1034\langfe3082\langnp1034 Por supuesto, cada animal ha tenido que adecuarse a su medio ambiente para poder comer, echando mano de aquello que no le intoxica y s\'ed le alimenta.}{
+\par }{\lang1034\langfe3082\langnp1034 Un perro, por ejemplo, puede convertirse del carnivorismo al vegetarianismo si se le acostumbra a ello, y un gato callejero no tarda mucho en convertirse en un ser omn\'edvoro si quiere sobrevivir en la jungla de asfalto.
+}{
+\par }{\lang1034\langfe3082\langnp1034 Hay primates, como los babuinos y los mandriles, que pueden ser eventualmente carn\'edvoros, de la misma manera que hay hombres que pueden pasar de comer todo tipo de alimentos a consumir casi exclusivamente f
+rutas y verduras.}{
+\par }{\lang1034\langfe3082\langnp1034 Mucho se ha hablado de lo que debe ser una alimentaci\'f3
+n natural para el ser humano, dando por sentado que el vegetarianismo debe de serlo, pero, ni siquiera el hombre de las cavernas, o el Pitecantropus erectus, se alimentaban exclusivamente de frutas y hierbas.}{
+\par }{\lang1034\langfe3082\langnp1034 En muchas culturas, el vegetarianismo fue adoptado m\'e1s como una filosof\'eda espiritual que como una forma de alimentaci\'f3n. Oriente es una buena prueba de ello.}{
+\par }{\lang1034\langfe3082\langnp1034 Los occidentales han copiado de Oriente las ideas espirituales y alimentarias, pero el vegetarianismo no se introdujo gen\'e9
+ricamente en nuestras culturas junto al budismo, sino como un recurso para adelgazar o recuperar la salud, aduciendo que el vegetarianismo es m\'e1s sano y natural que el comer de todo.}{
+\par }{\lang1034\langfe3082\langnp1034 El vegetarianismo es un tipo de alimentaci\'f3n que se puede asumir o adoptar durante un tiempo determinado, y entre un sector de la poblaci\'f3n que va de los 21 a los 41 a\'f1os. Ni antes ni despu\'e9s de estas edades
+ se recomienda seguir un vegetarianismo a ultranza, ya que los alimentos de origen animal son importantes y necesarios para el desarrollo de los ni\'f1os y para el cuidado de salud de los mayores.}{
+\par }{\lang1034\langfe3082\langnp1034 Es cierto que el mundo vegetal puede ofrecernos un amplio abanico de nutrientes, y que, en ausencia de la carne, el ser humano podr\'eda adecuarse a una vida completamente vegetariana, pero para ello habr\'ed
+a que cambiar no solamente la alimentaci\'f3n, sino toda una serie de h\'e1bitos.}{
+\par }{\lang1034\langfe3082\langnp1034 En este libro propondremos una serie de recetas basadas en una alimentaci\'f3n sana y natural orientada al vegetarianismo, pero no pretenderemos conseguir a trav\'e9
+s de ellas curaciones extraordinarias ni dietas de adelgazamiento milagrosas, ya que la alimentaci\'f3n, como cualquier otro factor cultural del ser humano, no debe considerarse nunca una panacea universal, sino un h\'e1
+bito o una forma de vida, o, simplemente, un acto m\'e1s de nuestra vida cotidiana, que no intenta hacer que dejemos de comer carne o productos de origen animal, sino presentar una alternativa a la dif\'edcil tarea de la comida diaria.
+\par }\pard \qc \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 
+\par 
+\par 
+\par 
+\par }\pard\plain \s1\ql \li0\ri0\sa240\keepn\nowidctlpar\faauto\outlinelevel0\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\kerning32\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032920}Notas{\*\bkmkend _Toc86032920} 
+
+\par }\pard\plain \qj \li360\ri0\nowidctlpar\faauto\rin0\lin360\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 * Al final de las recetas, se indica el baremo de costo de las mismas, mediante s\'ed
+mbolos $ ($ = econ\'f3mico, $$ = asequible, $$$ = caro).
+\par 
+\par * Aunque el t\'edtulo indica \'93cocina vegetariana\'94, se trata en realidad de ovo-lacto-vegetariana, y no vegetariana en sentido estricto.}{\b\f29\fs48\lang1034\langfe3082\langnp1034 
+\par 
+\par }\pard \qc \li360\ri0\nowidctlpar\faauto\rin0\lin360\itap0 {\lang1034\langfe3082\langnp1034 \page }{\b\f29\fs48\lang1034\langfe3082\langnp1034 \'cdNDICE
+\par }\pard \qc \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\f29\fs48\lang1034\langfe3082\langnp1034 
+\par }\pard\plain \s17\qj \li0\ri0\nowidctlpar\tqr\tldot\tx8497\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\field\fldedit{\*\fldinst {\lang1034\langfe3082\langnp1034  TOC \\o "1-2" \\n \\p " " \\h \\z \\u }}{\fldrslt 
+{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032919"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003100390000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 CONSEJOS PR\'c1CTICOS SOBRE LA COCINA VEGETARIANA}}}{
+\cs20\ul\cf2\lang1024\langfe1024\noproof 
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {
+\par }\pard\plain \s17\qj \li0\ri0\nowidctlpar\tqr\tldot\tx8497\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\
+l "_Toc86032920"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003200300000000000000000}}}{\fldrslt {
+\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Notas}}}{\cs20\ul\cf2\lang1024\langfe1024\noproof 
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {
+\par }\pard\plain \s17\qj \li0\ri0\nowidctlpar\tqr\tldot\tx8497\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\
+l "_Toc86032921"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003200310000000000000000}}}{\fldrslt {
+\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 ENSALADAS}}}{\f0\lang1024\langfe1024\noproof 
+\par }\pard\plain \s19\qj \li240\ri0\nowidctlpar\tqr\tldot\tx8497\faauto\rin0\lin240\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof 
+HYPERLINK \\l "_Toc86032922"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003200320000000000000000}}
+}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Ensalada de Soja y Aguacate}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032923"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003200330000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Ensalada de Queso Fresco}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032924"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003200340000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Ensalada de Patatas}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032925"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003200350000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Ensalada de Fruta y Queso}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032926"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003200360000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Ensalada de Zanahoria}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032927"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003200370000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Ensalada de Fruta y Yogur}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032928"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003200380000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Ensalada Verde}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032929"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003200390000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Ensalada Casera}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032930"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003300300000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Ensalada de Frutas}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032931"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003300310000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Ensalada de Tomate}}}{\f0\lang1024\langfe1024\noproof 
+\par }\pard\plain \s17\qj \li0\ri0\nowidctlpar\tqr\tldot\tx8497\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\cs20\ul\cf2\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032932"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003300320000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 SOPAS}}}{\f0\lang1024\langfe1024\noproof 
+\par }\pard\plain \s19\qj \li240\ri0\nowidctlpar\tqr\tldot\tx8497\faauto\rin0\lin240\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof 
+HYPERLINK \\l "_Toc86032933"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003300330000000000000000}}
+}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Sopa de Berros}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032934"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003300340000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Sopa de Apio}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032935"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003300350000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Sopa de Puerros y Tapioca}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032936"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003300360000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Crema de Almendras}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032937"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003300370000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Crema de Calabac\'edn}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032938"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003300380000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Sopa de Aguacate}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032939"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003300390000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Crema de Tomate}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032940"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003400300000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Crema de Pepino}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032941"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003400310000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Sopa de Arroz}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032942"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003400320000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Sopa de Ajo}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032943"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003400330000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Sopa de Cebolla}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032944"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003400340000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Sopa de Avena}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032945"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003400350000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Sopa Minestrone}}}{\f0\lang1024\langfe1024\noproof 
+\par }\pard\plain \s17\qj \li0\ri0\nowidctlpar\tqr\tldot\tx8497\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\cs20\ul\cf2\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032946"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003400360000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 PLATOS FUERTES}}}{\f0\lang1024\langfe1024\noproof 
+\par }\pard\plain \s19\qj \li240\ri0\nowidctlpar\tqr\tldot\tx8497\faauto\rin0\lin240\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof 
+HYPERLINK \\l "_Toc86032947"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003400370000000000000000}}
+}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Tortilla de Patatas}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032948"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003400380000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Tortilla de Espinacas}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032949"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003400390000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Tortilla de Berenjenas}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032950"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003500300000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Espaguetis al Burro}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032951"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003500310000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Salpic\'f3n de Verduras}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032952"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003500320000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Coliflor al Grat\'e9n}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032953"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003500330000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Filetes de Berenjena}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032954"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003500340000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Acelgas al Grat\'e9n}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032955"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003500350000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Tortilla de Calabac\'edn}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032956"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003500360000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Pastel de Patatas}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032957"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003500370000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Acelgas Salteadas}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032958"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003500380000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Espinacas con Pasas}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032959"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003500390000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Puerros Gratinados}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032960"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003600300000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Berenjenas Rellenas}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032961"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003600310000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Esp\'e1rragos al Queso}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032962"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003600320000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Pastel de Zanahorias}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032963"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003600330000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Alcachofas Estofadas}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032964"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003600340000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Arroz Vegetal}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032965"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003600350000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Arroz Verde Argui\'f1az}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032966"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003600360000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Macarrones con Avellanas}}}{\f0\lang1024\langfe1024\noproof 
+\par }\pard\plain \s17\qj \li0\ri0\nowidctlpar\tqr\tldot\tx8497\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\cs20\ul\cf2\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032967"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003600370000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 EJEMPLO DE MEN\'da COMPLETO}}}{\f0\lang1024\langfe1024\noproof 
+
+\par }\pard\plain \s19\qj \li240\ri0\nowidctlpar\tqr\tldot\tx8497\faauto\rin0\lin240\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof 
+HYPERLINK \\l "_Toc86032968"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003600380000000000000000}}
+}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Fondos de alcachofa}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032969"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003600390000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Entrem\'e9s de verduras}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032970"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003700300000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Crema rusa}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032971"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003700310000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 Macedonia con helado}}}{\f0\lang1024\langfe1024\noproof 
+\par }\pard\plain \s17\qj \li0\ri0\nowidctlpar\tqr\tldot\tx8497\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\cs20\ul\cf2\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032972"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003700320000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof\langnp1034 MEDIDAS Y PESOS}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032973"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003700330000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof CANTIDADES POR PERSONA}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032974"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003700340000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof DATOS PARA UNA DIETA EQUILIBRADA}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\cs20\ul\cf2\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032975"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003700350000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof \'cdNDICE DE ALIMENTOS}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032976"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003700360000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof GLOSARIO GENERAL HISPANOAMERICANO}}}{\f0\lang1024\langfe1024\noproof 
+\par }{\field\fldedit{\*\fldinst {\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\lang1024\langfe1024\noproof HYPERLINK \\l "_Toc86032977"}{\cs20\ul\cf2\lang1024\langfe1024\noproof  }{\ul\cf2\lang1024\langfe1024\noproof {\*\datafield 
+08d0c9ea79f9bace118c8200aa004ba90b02000000080000000d0000005f0054006f0063003800360030003300320039003700370000000000000000}}}{\fldrslt {\cs20\ul\cf2\lang1024\langfe1024\noproof GLOSARIO DE COCINA HISPANOAMERICANA}}}{\f0\lang1024\langfe1024\noproof 
+\par }\pard\plain \s1\qc \li0\ri0\sa240\keepn\nowidctlpar\faauto\outlinelevel0\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\kerning32\cgrid\langnp3082\langfenp3082 }}\pard\plain \s1\qc \li0\ri0\sa240\keepn\nowidctlpar\faauto\outlinelevel0\rin0\lin0\itap0 
+\b\f29\fs28\lang3082\langfe3082\kerning32\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 \page {\*\bkmkstart _Toc86032921}ENSALADAS}{{\*\bkmkend _Toc86032921}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032922}Ensalada de Soja y Aguacate}{
+{\*\bkmkend _Toc86032922}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\i\lang1034\langfe3082\langnp1034 \emdash  }{\lang1034\langfe3082\langnp1034 300 g de brotes de soja}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  2 aguacates}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  25 g de cacahuetes tostados}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Zumo de lim\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de sal yodada}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de piment\'f3n picante}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Unas gotas de aceite de oliva}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Unas gotas de vinagre}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Pimienta al gusto
+\par }{
+\par }{\i\lang1034\langfe3082\langnp1034 Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Lavar y escurrir los brotes de soja y colocarlos como fondo en la ensaladera.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   Pelar y quitar el hueso a los aguacates, trocearlos a dados y a\'f1adirlos a la ensaladera, rod\'e1ndolos con un poco de zumo de lim\'f3n para que no se pongan negros.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Incorporar los cacahuetes y ali\'f1arlo todo con la sal, la pimienta, el piment\'f3n picante, el aceite de oliva, el vinagre y unas gotas de zumo de lim\'f3n. Remover un poco y servir.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032923}Ensalada de Queso Fresco}{
+{\*\bkmkend _Toc86032923}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\i\lang1034\langfe3082\langnp1034 \emdash  }{\lang1034\langfe3082\langnp1034 250 g de queso fresco 
+\par \emdash  1/4 de escarola}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cebolla peque\'f1a}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  90 g de at\'fan sin aceite}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una rama de apio tierno}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de sal yodada}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de pimienta blanca
+\par }{
+\par }{\i\lang1034\langfe3082\langnp1034 Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   Cortar la escarola en juliana y el apio a rodajas finas; ponerlo todo en una fuente. Incorporar la cebolla cortada a rodajas finas y el at\'fan y salpimentar ligeramente.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Remover un poco, poner por encima el queso fresco bien desmenuzado, dejar reposar unos breves minutos en lugar fresco y servir.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032924}Ensalada de Patatas}{
+{\*\bkmkend _Toc86032924}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\i\lang1034\langfe3082\langnp1034 \emdash  }{\lang1034\langfe3082\langnp1034 4 patatas grandes cocidas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  4 pepinillos en vinagre}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  1/4 de col}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cebolla}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Medio vaso de crema de leche}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  12 olivas negras sin hueso}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Sal y pimienta al gusto
+\par }{
+\par }{\i\lang1034\langfe3082\langnp1034 Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Pelar y cortar a daditos las patatas, y ponerlas como base en una ensaladera.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   Picar la col muy finamente y a\'f1adirla. Salpimentar al gusto y ba\'f1ar con la crema de leche. Remover bien e ir a\'f1adiendo los pepinillos, las o
+livas y la cebolla, todo picado muy finamente. Remover otra vez y rectificar de sal y pimienta.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Dejar reposar unos minutos en un lugar fresco y servir.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032925}Ensalada de Fruta y Queso}{
+{\*\bkmkend _Toc86032925}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\i\lang1034\langfe3082\langnp1034 \emdash  }{\lang1034\langfe3082\langnp1034 Una manzana}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pera}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un pl\'e1tano}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  25 g de pasitas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  25 g de nueces picadas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  200 g de queso fresco sin sal
+\par \emdash  Una cucharada de miel o de fructosa (az\'facar de frutas)
+\par }{
+\par }{\i\lang1034\langfe3082\langnp1034 Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se lavan y descorazonan la pera y la manzana y se cortan a daditos. Se corta el pl\'e1tano en rodajas. Se ponen en una ensaladera y se incorporan las nueces picadas y las pasitas.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se roc\'edan con la miel o az\'facar de frutas, se remueve bien y se esparce por encima el queso fresco bien desmenuzado. Se deja reposar unos breves minutos en un lugar fresco y se sirve.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032926}Ensalada de Zanahoria}{
+{\*\bkmkend _Toc86032926}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un kilo de zanahorias}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Zumo de un lim\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cucharadita de piment\'f3n picante}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Sal y pimienta al gusto   
+\par 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se lavan y pelan las zanahorias, y luego se van rallando dentro de la ensaladera.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   Se les pone un poco del zumo de lim\'f3n y se ali\'f1an con el piment\'f3n picante, la sal y la pimienta. Se ba\'f1an con el resto del zumo de lim\'f3
+n, se remueve bien, se deja reposar unos minutos en un lugar fresco y se sirve.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032927}Ensalada de Fruta y Yogur}{
+{\*\bkmkend _Toc86032927}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una manzana}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pera}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un pl\'e1tano}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  25 g de pasitas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  25 g de nueces picadas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  200 g de yogur}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  30 g de coco rallado}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cucharada de miel}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se lavan y descorazonan la pera y la manzana y se cortan a daditos. Se corta el pl\'e1tano en rodajas. Se ponen en una ensaladera y se incorporan las nueces picadas, las pasitas y el coco rallado.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se roc\'eda con la miel, se remueve bien y se esparce por encima el yogur, se vuelve a remover ligeramente. Se deja reposar unos breves minutos en un lugar fresco y se sirve.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032928}Ensalada Verde}{
+{\*\bkmkend _Toc86032928}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Media lechuga}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un pepino}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un aguacate}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una rama de apio tierno}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Medio pimiento verde}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  100 g de brotes de soja}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Zumo de lim\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Sal y pimienta al gusto}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de piment\'f3n picante}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se lava y corta en juliana la lechuga y se pone de base en la ensaladera.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se pela el pepino y se corta a rodajas finas.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se pela y deshuesa el aguacate, y se trocea en lonchas.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se pica la rama de apio, y se lava, desvena y pica el pimiento verde.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se pone todo en la ensaladera y se cubre por encima con los brotes de soja.}{
+\par }{\lang1034\langfe3082\langnp1034 Salpimentar y sazonar con el piment\'f3n picante, ba\'f1ar con el zumo de un lim\'f3n, remover un poco y servir.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032929}Ensalada Casera}{
+{\*\bkmkend _Toc86032929}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\i\lang1034\langfe3082\langnp1034 \emdash  }{\lang1034\langfe3082\langnp1034 Una lechuga}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cebolla}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una zanahoria}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un tomate}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un pepino}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un lim\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de sal yodada}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de pimienta negra}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Unas gotas de aceite de oliva}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Unas gotas de vinagre}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   Cortar la lechuga en juliana, la cebolla a rodajas finas, el pepino a rodajas, el tomate a dados y la zanahoria rallada. Ponerlo todo en una ensaladera, remover un poco y ali\'f1ar con el zumo de lim\'f3
+n, la sal y la pimienta.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Remover bien y verter por encima las gotas de aceite de oliva y las de vinagre. Volver a remover un poco y servir.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032930}Ensalada de Frutas}{
+{\*\bkmkend _Toc86032930}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\i\lang1034\langfe3082\langnp1034 \emdash  }{\lang1034\langfe3082\langnp1034 Un pl\'e1tano}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una manzana}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pera}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  2 naranjas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  1 /4 pi\'f1a}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un melocot\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  1 /2 mel\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cucharada de miel o de az\'facar morena}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   Se van poniendo en una ensaladera el pl\'e1tano cortado a rodajas, la manzana y la pera descorazonadas y cortadas a daditos, una de las naranjas tambi\'e9n cortada a dados, la pi\'f1
+a pelada y cortada a dados finos, el melocot\'f3n a rodajas y el mel\'f3n, limpio de semillas y pelado, en bolitas.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   Se le agrega la miel o la az\'facar, se remueve un poco y se ba\'f1a con el zumo de la otra naranja; se vuelve a remover y se deja reposar en un lugar fresco durante unos minutos, y ya se puede servir.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032931}Ensalada de Tomate}{
+{\*\bkmkend _Toc86032931}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\i\lang1034\langfe3082\langnp1034 \emdash  }{\lang1034\langfe3082\langnp1034 Un kilo de tomates para ensalada}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  2 dientes de ajo}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Ramas de perejil}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un chorrito de aceite de oliva}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Unas gotas de vinagre}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Sal yodada de grano grueso}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Pimienta al gusto}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se limpian bien los tomates, se cortan en rodajas transversales y se colocan en una fuente. Despu\'e9s se salpimentan y se les espolvorea por encima los dientes de ajo y la
+s ramas de perejil picados muy finamente, y se roc\'edan con el aceite de oliva y las gotas de vinagre.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Dejar reposar unos minutos en un lugar fresco, y servir.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $
+\par }\pard\plain \s1\qc \li0\ri0\sa240\keepn\nowidctlpar\faauto\outlinelevel0\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\kerning32\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 \page }{\lang1034\langfe3082\langnp1034 
+{\*\bkmkstart _Toc86032932}SOPAS}{{\*\bkmkend _Toc86032932}
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032933}Sopa de Berros}{
+{\*\bkmkend _Toc86032933}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\i\lang1034\langfe3082\langnp1034 \emdash  }{\lang1034\langfe3082\langnp1034 2 manojos de berros}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  2 cebollas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  2 patatas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  3/4 de litro de caldo de verduras 
+\par \emdash  Aceite de oliva}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de sal}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Pimienta al gusto}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  En una cazuela o sart\'e9n se sofr\'eden con unas gotas de aceite de ma\'edz las patatas y las cebollas anteriormente peladas y cortadas finamente.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   En cuanto tomen color, se les a\'f1ade la mitad de los berros, bien lavados y cortados, y se deja cocer a fuego lento durante 3 o 4 minutos.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se incorpora el caldo y se salpimenta. Se tapa el recipiente y se deja cocer unos veinte minutos hasta que las verduras est\'e9n tiernas.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se retira del fuego, se deja enfriar y se pasa por la batidora. Se pone en la nevera durante 30 minutos por lo menos y, justo antes de servir, se le a\'f1
+ade el resto de los berros picados finamente, y se sirve bien fr\'eda.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032934}Sopa de Apio}{
+{\*\bkmkend _Toc86032934}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\i\lang1034\langfe3082\langnp1034 \emdash  2 }{\lang1034\langfe3082\langnp1034 cogollos de apio}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  2 litros de caldo vegetal}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una tacita de arroz integral}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  100 g de queso seco rallado}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Aceite de soja}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de sal yodada}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de pimienta blanca}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se limpia y trocea el apio, y se sofr\'ede en una cazuela con unas gotas de aceite, e inmediatamente se le a\'f1ade el arroz integral, se remueve un poco para que coja color y se ba\'f1
+a todo con el caldo vegetal. Se tapa la cazuela y se deja cocer a fuego medio entre 30 y 40 minutos, revisando la cocci\'f3n de vez en cuando hasta que el apio y el arroz est\'e9n tiernos; se salpimenta ligeramente, se deja cocer 5 minutos m\'e1s.}{
+
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se retira del fuego, se le a\'f1ade el queso rallado y se sirve bien caliente.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032935}Sopa de Puerros y Tapioca}{
+{\*\bkmkend _Toc86032935}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\i\lang1034\langfe3082\langnp1034 \emdash  }{\lang1034\langfe3082\langnp1034 3 puerros}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cebolla}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  3 cucharadas de tapioca}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cucharada de harina}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Aceite de soja}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un poco de perejil}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un litro de agua hirviendo}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de sal yodada}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   En una cazuela se pone un chorro de aceite para rehogar la cebolla, y en cuanto empiece a tomar color se le a\'f1
+ade la harina. Remover bien y agregar el litro de agua hirviendo con una pizca de sal. En cuanto empiece a hervir de nuevo se le a\'f1aden los puerros bien limpios y troceados.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se deja cocer a fuego medio revisando la cocci\'f3n, ya que en cuanto los puerros est\'e9n en su punto hay que a\'f1
+adir la tapioca, removiendo de vez en cuando y manteniendo el fuego vivo hasta que la tapioca espese.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se retira del fuego, se le espolvorea el perejil por encima y se sirve bien caliente.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032936}Crema de Almendras}{
+{\*\bkmkend _Toc86032936}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  75 g de miga de pan}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  50 g de almendras crudas peladas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  3/4 de litro de agua fr\'eda}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  8 almendras tostadas y peladas, pero sin sal}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un diente de ajo}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Aceite de oliva}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Vinagre de Jerez}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de sal yodada}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  En un mortero se hace una pasta machacando las almendras crudas junto al ajo y a\'f1adiendo una pizca de sal.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Remojar la miga de pan en agua fr\'eda, escurrirla y a\'f1adirla al mortero, machacando de nuevo y mezcl\'e1ndolo todo hasta que la pasta sea homog\'e9nea; mientras, se va a\'f1
+adiendo un chorrito de aceite, como si se estuviera haciendo mayonesa, y por \'faltimo se agregan unas gotas de vinagre, sin dejar de remover.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   Se pasa a una cazuela la mezcla y se le a\'f1ade agua fr\'eda poco a poco y removiendo, hasta que adquiera una consistencia cremosa.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se deja reposar unos minutos en lugar fresco, se sirve en platos individuales adornados con un par de almendras tostadas cada uno, y se sirve.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $$}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032937}Crema de Calabac\'edn}{
+{\*\bkmkend _Toc86032937}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\i\lang1034\langfe3082\langnp1034 \emdash  2 }{\lang1034\langfe3082\langnp1034 calabacines grandes}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  2 litros de caldo vegetal}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cebolla}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  2 dientes de ajo}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  2 zanahorias medianas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  2 patatas medianas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  1 /4 de litro de leche}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de sal}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Pimienta al gusto}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   Se ponen a cocer en el caldo la cebolla, los dientes de ajo y las zanahorias, todo previamente pelado y cortado a discreci\'f3n.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Cuando las zanahorias est\'e9n semicocidas, a\'f1adir las patatas peladas y cortadas a dados, y los calabacines limpios y cortados a
+ rodajas. Se salpimenta ligeramente y se deja cocer durante 20 minutos a fuego lento hasta que las verduras est\'e9n en su punto.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   Se retira del fuego, se a\'f1ade la leche y se pasa todo por la batidora, se corrige de sal y pimienta y se sirve de inmediato bien caliente.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032938}Sopa de Aguacate}{
+{\*\bkmkend _Toc86032938}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  4 aguacates}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  2 yogures naturales}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  3/4 de litro de caldo vegetal}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un lim\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de piment\'f3n picante}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de sal y pimienta}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Partir tres aguacates por la mitad, sacar los respectivos huesos y separar la pulpa de la c\'e1scara. Poner la pulpa en un recipiente y ba\'f1arla con zumo de lim\'f3
+n para que no se ennegrezca; sazonar con el piment\'f3n picante, la sal y la pimienta.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Acto seguido se le a\'f1aden los yogures y el caldo, se remueve bien y se pasa por la batidora hasta conseguir una crema homog\'e9nea. Se guarda en la nevera durante media hora por lo menos.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Antes de servir se adorna la sopa esparciendo por encima lonchas del cuarto aguacate.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $$}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032939}Crema de Tomate}{
+{\*\bkmkend _Toc86032939}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\i\lang1034\langfe3082\langnp1034 \emdash  }{\lang1034\langfe3082\langnp1034 Un kilo de tomates maduros}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un puerro mediano}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un patata mediana}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  50 g de arroz}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Aceite de oliva}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  2 dl de crema de leche}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  100 g de queso fresco desmigado}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cucharadita de az\'facar}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de sal y pimienta}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   Escaldar los tomates, pelarlos y exprimir las semillas. Lavar y cortar finamente el puerro. Pelar la patata y cortarla a daditos.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Rehogar el puerro en aceite caliente y a\'f1adirle la patata para que terminen de rehogarse juntos. A\'f1adir el tomate, el arroz, una pizca de sal y el az\'facar, y acto seguido cubrirlo todo con agua, dej\'e1
+ndolo cocer durante 25 minutos a fuego lento.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Retirar del fuego, pasar por la batidora y colar. Poner otra vez al fuego y a\'f1adir la crema de leche, removiendo un poco para que se ligue.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Finalmente, a\'f1adir el queso desmigado, retirar del fuego y servir bien caliente.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032940}Crema de Pepino}{
+{\*\bkmkend _Toc86032940}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\i\lang1034\langfe3082\langnp1034 \emdash  }{\lang1034\langfe3082\langnp1034 Un pepino mediano}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  4 patatas grandes}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un litro de agua}{
+\par }{\lang1046\langfe3082\langnp1046 \emdash  400 ml de leche
+\par \emdash  200 ml de nata l\'edquida
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cebolla peque\'f1a}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cucharadita de eneldo}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de sal y pimienta}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   Pelar la cebolla y picarla finamente. Pelar el pepino, sacarle las semillas del centro y picar a daditos la pulpa restante. Pelar las patatas y trocearlas a daditos.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   Poner el agua al fuego con un poco de sal y pimienta y a\'f1adir las patatas, dej\'e1ndolas cocer durante unos 30 minutos o hasta que est\'e9n en su punto.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   Sacar las patas, hacerlas pur\'e9 y reservar el caldo. Una vez hecho el pur\'e9, meterlo en el caldo, junto con la nata liquida, la leche, la cebolla picada y el pepino, removiendo todo hasta que l
+igue la mezcla. Dejar cocer durante diez minutos y corregir de sal y pimienta.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Retirar del fuego y espolvorear por encima el eneldo finamente picado, y servir de inmediato.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032941}Sopa de Arroz}{
+{\*\bkmkend _Toc86032941}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\i\lang1034\langfe3082\langnp1034 \emdash  }{\lang1034\langfe3082\langnp1034 Un litro de caldo vegetal}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  80 g de arroz integral}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  2 tomates maduros}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un diente de ajo}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una ramita de hierbabuena}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Aceite de oliva}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de sal yodada}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se pone a cocer el arroz integral en el caldo vegetal durante 20 minutos.}{
+\par }{\lang1034\langfe3082\langnp1034 Mientras tanto se pelan los tomates y se exprimen las semillas, para sofre\'edrlos junto al ajo y la hierbabuena bien picados.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Una vez listo el sofrito, se vierte sobre el caldo en el arroz; se pone a luego vivo y, cuando alcance la ebullici\'f3n, se deja hervir por espacio de 2 minutos.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se revisa la cocci\'f3n para ver si el arroz est\'e1 en su punto, se retira del fuego y se sirve bien caliente.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032942}Sopa de Ajo}{{\*\bkmkend _Toc86032942
+}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  250 g de pan}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cabeza de ajos}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un litro y medio de caldo vegetal}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Aceite de oliva}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cucharadita de piment\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Sal yodada al gusto}{
+\par }{\lang1046\langfe3082\langnp1046 \emdash  100 gramos de queso tipo manchego
+\par }{\i\lang1046\langfe3082\langnp1046 
+\par }{\i\lang1034\langfe3082\langnp1034 Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   Se trocean finamente los dientes de ajo y se corta el pan en rebanadas finas o en dados.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se ponen los ajos en la sart\'e9n, y cuando est\'e9n dorados se les a\'f1ade el pan.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Mientras se rehogan el pan y los ajos, se les espolvorea por encima el piment\'f3n y se deja cocer todo durante un par de minutos m\'e1s. Acto seguido se a\'f1
+ade el litro y medio de caldo, se rectifica de sal y se deja cocer durante 15 minutos a fuego lento.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Cortar el queso a tacos y poner un poco en cada plato individual. La sopa se retira del fuego y se sirve pr\'e1cticamente hirviendo para que se deshaga el queso en cada plato.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032943}Sopa de Cebolla}{
+{\*\bkmkend _Toc86032943}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\i\lang1034\langfe3082\langnp1034 \emdash  }{\lang1034\langfe3082\langnp1034 1/2 kilo de cebollas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  250 g de pan}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Aceite de oliva}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  2 cucharadas rasas de harina}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Litro y medio de caldo vegetal}{
+\par }{\lang1046\langfe3082\langnp1046 \emdash  100 g de queso emmenthal o gruyere
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de sal yodada}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  4 huevos}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se pelan y se cortan las cebollas a lo ancho y se doran en una cazuela de barro, y cuando empiecen a dorarse se les a\'f1ade la harina. Se deja rehogar removiendo durante un par de minutos, y se le a\'f1
+ade el caldo para dejarlo cocer todo durante 10 minutos a fuego lento.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Aparte, se cortan cuatro rebanadas generosas de pan, se doran, se les pone una loncha de queso por encima y se reservan.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   Disponer de cuatro platos hondos de barro, poner un huevo crudo en cada uno de ellos, y cuando el caldo donde se han hecho las cebollas lleve hirviendo un par de minutos, se sirve un cuchar\'f3
+n y medio de caldo, con bastante cebolla, en cada plato; se pone una rebanada de pan con queso encima de cada plato, se a\'f1ade un poco m\'e1s de caldo y se meten los platos al horno para que el queso se funda y se gratine.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Retirar del horno y servir bien caliente.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032944}Sopa de Avena}{
+{\*\bkmkend _Toc86032944}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\i\lang1034\langfe3082\langnp1034 \emdash  }{\lang1034\langfe3082\langnp1034 Un kilo de espinacas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  6 cucharadas soperas de copos de avena}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  1/4 de litro de leche}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  2 cebollas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un litro de caldo vegetal}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Aceite de oliva}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cucharada de salsa de soja}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Sal yodada al gusto}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se lavan muy bien las espinacas, se cortan en juliana fina y se ponen a cocer al vapor.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se trocean las cebollas y se ponen a rehogar en una cazuela de barro.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   Se escurren las espinacas ya cocidas y se ponen a rehogar junto a las cebollas, y de inmediato se les a\'f1ade el caldo y los copos de avena, para dejarlo cocer todo durante 20 minutos a fuego medio.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Pasado este tiempo, a\'f1adir la leche, remover bien, retirar del fuego, pasar por la batidora y servir bien caliente.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032945}Sopa Minestrone}{
+{\*\bkmkend _Toc86032945}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  1/4 de kilo de patatas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  1/4 de kilo de berza}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un puerro}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una berenjena}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una rama de apio}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  2 tomates maduros}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  50 g de queso rallado}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  150 g de fideos}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Aceite de oliva}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un pellizco de albahaca}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un pellizco de perejil picado}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Sal yodada y pimienta al gusto}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   Se pone a hervir litro y medio de agua con un poco de sal y un chorrito de aceite.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Mientras tanto se limpian y trocean todas las verduras.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  En cuanto el agua entre en ebullici\'f3n, se le a\'f1aden las verduras, se salpimenta al gusto y se deja cocer a fuego vivo durante 10 minutos.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  En cuanto el agua vuelva a hervir pasados los diez minutos de cocci\'f3n, se a\'f1aden los fideos y se sazona todo con la albahaca, el perejil y otro chorrito de aceite de oliva, dejando cocer unos minutos m\'e1
+s, hasta que las verduras est\'e9n en su punto. Entonces se retira del fuego, se espolvorea con el queso rallado y se sirve bien caliente.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $
+\par }\pard\plain \s1\qc \li0\ri0\sa240\keepn\nowidctlpar\faauto\outlinelevel0\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\kerning32\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 \page {\*\bkmkstart _Toc86032946}PLATOS FUERTES}{
+{\*\bkmkend _Toc86032946}
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032947}Tortilla de Patatas}{
+{\*\bkmkend _Toc86032947}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\i\lang1034\langfe3082\langnp1034 \emdash  }{\lang1034\langfe3082\langnp1034 8 huevos}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  4 patatas medianas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cebolla grande}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Aceite}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Sal y pimienta al gusto}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   Se lavan, pelan y cortan las patatas a dados, y se pica la cebolla. Despu\'e9s se fr\'eden las patatas con abundante aceite hasta que est\'e9n doradas y se reservan.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Aparte, se sofr\'ede la cebolla hasta que est\'e9 dorada, y se reserva tambi\'e9n.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   Se baten los huevos, se salpimentan y se les incorporan las patatas y la cebolla; se liga bien y se echa toda la mezcla en la sart\'e9
+n con aceite bien caliente; se le da vuelta a la tortilla a la mitad de la cocci\'f3n, para que se doren ambas caras. Se retira del fuego y se sirve fr\'eda o caliente.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032948}Tortilla de Espinacas}{
+{\*\bkmkend _Toc86032948}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\i\lang1034\langfe3082\langnp1034 \emdash  }{\lang1034\langfe3082\langnp1034 8 huevos}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  400 g de espinacas cocidas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  100 g de queso tierno}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Sal y pimienta al gusto}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se baten los huevos. Se les a\'f1aden las espinacas y el queso cortado en trozos finos. Se liga todo y se pone en una sart\'e9n con aceite bien caliente, volteando la tortilla a mitad de la cocci\'f3
+n para que se dore por ambos lados. Se retira del fuego y se puede servir fr\'eda o caliente.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032949}Tortilla de Berenjenas}{
+{\*\bkmkend _Toc86032949}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  8 huevos}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  2 berenjenas medianas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cebolla grande}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Aceite}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Sal y pimienta al gusto}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se lavan, pelan y cortan las berenjenas a dados, y se pica la cebolla. Despu\'e9s se fr\'eden las berenjenas con abundante aceite hasta que est\'e9n doradas y se reservan.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Aparte se sofr\'ede la cebolla hasta que est\'e9 dorada, y tambi\'e9n se reserva.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se baten los huevos, se salpimentan y se les incorporan las berenjenas y la cebolla; se liga bien y se echa toda la mezcla en la sart\'e9n con aceite bien caliente, d\'e1
+ndole la vuelta a la tortilla a la mitad de la cocci\'f3n, para que se doren ambas caras. Se retira del fuego y se sirve fr\'eda o caliente.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032950}Espaguetis al Burro}{
+{\*\bkmkend _Toc86032950}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\i\lang1034\langfe3082\langnp1034 \emdash  }{\lang1034\langfe3082\langnp1034 500 g de espaguetis}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  }{\i\lang1034\langfe3082\langnp1034 A }{\lang1034\langfe3082\langnp1034 cucharadas soperas de mantequilla}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cucharadita de perejil picado}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cucharadita de ajo en polvo}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cucharadita de pimienta negra}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Sal al gusto}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  150 g de queso parmesano}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un poco de aceite}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se ponen a calentar 2 litros de agua con un pu\'f1ado de sal y un chorro de aceite, y cuando rompa a hervir se le a\'f1aden los espaguetis y se dejan cocer entre 15 y 20 minutos, revisando la cocci\'f3
+n de vez en cuando para que no se pasen.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   Aparte se prepara la mantequilla con el perejil, el ajo en polvo, la pimienta y un poco de sal; se mezcla bien y se reserva en un lugar fresco.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Cuando los espaguetis est\'e9n en su punto, se retiran del fuego, se escurren y se ponen en una fuente amplia. Acto seguido se les a\'f1
+ade la mantequilla, se remueve bien, cuidando de que la mantequilla preparada sazone todos los espaguetis. Despu\'e9s se les espolvorea el queso parmesano por encima y se sirven.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032951}Salpic\'f3n de Verduras}{
+{\*\bkmkend _Toc86032951}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\i\lang1034\langfe3082\langnp1034 \emdash  }{\lang1034\langfe3082\langnp1034 Una berenjena}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cebolla}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un pimiento verde}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  150 g de champi\'f1ones}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  2 tomates}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de albahaca}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de or\'e9gano}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de tomillo}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un poco de aceite de oliva}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Sal y pimienta negra al gusto}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   Se corta la berenjena en rodajas, se sala y se deja escurrir durante media hora; se vuelve a lavar y se seca muy bien, ya que de esta manera no se pondr\'e1 negra.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   En una cazuela se pone a calentar un poco de aceite para rehogar lentamente la cebolla bien picada junto al pimiento cortado a tiras finas. Despu\'e9s se a\'f1aden las rodajas de berenjena, los champi\'f1
+ones limpios y cortados a l\'e1minas, los tomates pelados y troceados, y se sazona todo con la albahaca, el or\'e9gano y el tomillo. Remover bien, salpimentar al gusto y dejar cocer a fuego lento hasta que las verduras est\'e9
+n tiernas. Retirar del fuego y servir bien caliente.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032952}Coliflor al Grat\'e9n}{
+{\*\bkmkend _Toc86032952}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\i\lang1034\langfe3082\langnp1034 \emdash  }{\lang1034\langfe3082\langnp1034 Una coliflor}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  4 patatas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  70 g de mantequilla}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  50 g de harina}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  1/4 de litro de leche}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  1/4 de litro de caldo vegetal}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  100 g de queso gruyere}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Sal y pimienta al gusto}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   Coger las cabezuelas de la coliflor y trocear las patatas, y ponerlas a hervir juntas en agua hirviendo con sal.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Aparte, reservar una nuez de mantequilla para untar la fuente, y el resto se pone a calentar, y en cuanto se derrita se le a\'f1
+ade la harina y se remueve bien. Antes de que llegue a dorarse la harina, se agrega el caldo vegetal y la leche. Se sazona con una pizca de sal y se deja cocer a fuego lento durante 10 minutos. Pasado este tiempo se le ralla un poco m\'e1
+s de la mitad del queso, y se remueve bien hasta que espese.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Poner en una fuente untada con mantequilla las patatas y las cabezas de coliflor, ba\'f1arl
+as con la salsa de queso, espolvorearles el resto de queso rallado por encima, y meterlas a gratinar en el homo. En cuanto el queso est\'e9 dorado se retiran del horno y se sirven.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032953}Filetes de Berenjena}{
+{\*\bkmkend _Toc86032953}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\i\lang1034\langfe3082\langnp1034 \emdash  }{\lang1034\langfe3082\langnp1034 2 berenjenas grandes y gordas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  2 huevos}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un poco de harina}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Aceite}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Sal y pimienta al gusto}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   Cortar las berenjenas en rodajas diagonales y generosas, lavarlas, salarlas y dejarlas escurrir 30 minutos; volverlas a lavar y secarlas, sazon\'e1ndolas con un poco de sal y pimienta.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Batir los huevos y remojar en ellos las rodajas de berenjena, enharinarlas e ir poni\'e9ndolas en una sart\'e9n con abundante aceite bien caliente. Se van retirando del aceite en cuanto est\'e9
+n bien doradas, poni\'e9ndolas sobre una servilleta para que absorba el aceite sobrante, para servirlas de inmediato.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032954}Acelgas al Grat\'e9n}{
+{\*\bkmkend _Toc86032954}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\i\lang1034\langfe3082\langnp1034 \emdash  }{\lang1034\langfe3082\langnp1034 Un kilo de acelgas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  2 dientes de ajo}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  100 g de pan rallado}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  100 g de queso rallado}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  25 g de pi\'f1ones}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  75 g de nueces picadas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un poco de perejil picado}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Aceite de oliva}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Sal y pimienta al gusto}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un poco de mantequilla}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se lavan las acelgas, se ponen a cocer en agua con sal y se escurren. Despu\'e9s se pican menudamente y se reservan.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se ponen a sofre\'edr en una cazuela con aceite los dientes de ajo picados, el perejil, la mitad del pan rallado, las nueces y los pi\'f1ones, y en cuanto est\'e9
+n rehogados se agregan las acelgas y se remueve todo, salpiment\'e1ndolo al gusto, y se deja cocer un par de minutos m\'e1s.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Untar una fuente con mantequilla y poner en ella la mezcla de las acelgas, que cubriremos con el pan y el queso rallados, y rociar con un poco de mantequilla derretida.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se mete en el horno y se deja gratinar hasta que el queso est\'e9 dorado. Se retira del horno y se sirve caliente.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $$}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032955}Tortilla de Calabac\'edn}{
+{\*\bkmkend _Toc86032955}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\i\lang1034\langfe3082\langnp1034 \emdash  }{\lang1034\langfe3082\langnp1034 Un calabac\'edn mediano}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  9 huevos}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  50 g de queso manchego}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un poco de harina}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Sal y pimienta blanca al gusto}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se bate uno de los 9 huevos para rebozar el calabac\'edn, que lavaremos y cortaremos en rodajas, y una vez rebozadas con el huevo se pasan por la harina y se reservan.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   Batir los 8 huevos restantes, salpimentarlos al gusto y agregarles el queso finamente troceado y las rodajas de calabac\'edn rebozadas; remover bien y poner la mezcla en una sart\'e9
+n con aceite caliente, volteando la tortilla a mitad de la cocci\'f3n para que se doren bien ambos lados. Se retira del fuego y se sirve bien caliente.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032956}Pastel de Patatas}{
+{\*\bkmkend _Toc86032956}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  6 patatas medianas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una taza y media de leche}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una taza y media de queso parmesano}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  4 huevos}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de perejil picado}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cucharadita de harina}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Sal y pimienta negra reci\'e9n molida al gusto}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un poco de mantequilla}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se pelan y cuecen las patatas en agua con sal; se retiran, se escurren y se machacan hasta hacer un pur\'e9. Acto seguido se le a\'f1ade al pur\'e9 la leche caliente.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Aparte se baten las yemas de los huevos, y se les incorpora, removiendo, el queso, la harina y un poco de sal y pimienta. Despu\'e9s se juntan ambas mezclas, removiendo bien para que liguen, y una vez que est\'e9
+ ligada la mezcla, se le a\'f1aden, con cuidado y poco a poco, las claras de huevo batidas a punto de nieve.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se unta una fuente con m
+antequilla y se le pone dentro toda la mezcla, para introducirla en el horno a temperatura media durante 20 minutos. Se retira del horno y se espolvorea con el perejil picado y un poco de sal y pimienta reci\'e9n molida, y se sirve caliente.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032957}Acelgas Salteadas}{
+{\*\bkmkend _Toc86032957}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un kilo y medio de acelgas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  3 tomates}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cebolla}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  2 dientes de ajo}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  100 g de pi\'f1ones}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  6 cucharadas de aceite de oliva}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Sal y pimienta blanca al gusto}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se lavan y trocean las acelgas, se ponen a hervir en agua con sal, se escurren y se reservan.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Aparte, se pelan y pican la cebolla y los dientes de ajo, y se ponen a dorar en 6 cucharadas de aceite de oliva. En cuanto empiecen a tomar color, se agregan los tomates pelados y troceados. Salp
+imentar al gusto y dejar cocer a fuego lento durante 10 minutos.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Pasado este tiempo se incorporan las acelgas y los pi\'f1ones, se remueve todo para que se mezcle bien, y se le a\'f1ade una taza de agua caliente para que cueza durante 3 o 4 minutos m\'e1s a fuego
+ vivo. Se retira del fuego y se sirve bien caliente.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032958}Espinacas con Pasas}{
+{\*\bkmkend _Toc86032958}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\i\lang1034\langfe3082\langnp1034 \emdash  }{\lang1034\langfe3082\langnp1034 Un kilo de espinacas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  50 g de cacahuetes}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  25 g de pi\'f1ones}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  25 g de nueces picadas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  100 g de pasitas sin hueso}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  100 g de mantequilla}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Sal y pimienta al gusto}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se lavan muy bien las espinacas, se cuecen, se escurren y se reservan.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Aparte, en una sart\'e9n se pone la mantequilla a calentar y en ella se doran los cacahuetes, los pi\'f1ones, las nueces picadas y las pasitas.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  En cuanto est\'e9n doradas se les incorporan las espinacas, se remueve bien y se saltean durante 2 o 3 minutos. Se retiran del fuego y se sirven calientes.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $$}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032959}Puerros Gratinados}{
+{\*\bkmkend _Toc86032959}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\i\lang1034\langfe3082\langnp1034 \emdash  }{\lang1034\langfe3082\langnp1034 12 puerros}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  100 g de queso gruyere rallado}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  50 g de mantequilla}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Sal y pimienta blanca al gusto}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Lavar los puerros, cortar las ra\'edces y las puntas verdes, y ponerlos a cocer en agua con sal.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Una vez cocidos, se escurren, se salpimentan y se ponen en una fuente, se les espolvorea por encima el queso rallado y se les ba\'f1a con la mantequilla derretida.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se ponen a gratinar en el horno. Se retiran cuando el queso est\'e1 bien dorado, y se sirven calientes.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032960}Berenjenas Rellenas}{
+{\*\bkmkend _Toc86032960}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\i\lang1034\langfe3082\langnp1034 \emdash  }{\lang1034\langfe3082\langnp1034 4 berenjenas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  2 tomates}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cebolla}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una taza de arroz integral cocido}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  100 g de queso rallado}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de or\'e9gano}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de tomillo}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Sal y pimienta blanca al gusto}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un poco de aceite de oliva}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se lavan las berenjenas, se parten a lo largo por la mitad y se les vac\'eda la pulpa cuidadosamente para que no se rompa la piel, ya que la reservaremos para usarla m\'e1s adelante.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Aparte, en una sart\'e9n con aceite se pone a dorar la cebolla bien picada, y en cuanto empiece a tomar color se le a\'f1aden los tomates pelados y cortados a trozos, y se sazona el sofrito con sal, pimienta, or
+\'e9gano y tomillo. Se deja rehogar unos minutos y se a\'f1ade la pulpa de las berenjenas bien triturada. Remover bien y dejar cocer a fuego lento durante unos 10 minutos.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Pasado este tiempo se incorpora el arroz, y se remueve muy bien para que no se pegue durante un par de minutos.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se retira la mezcla del fuego y con ella se rellenan las pieles de berenjena. Se ponen en una fuente y se meten en el horno durante 30 minutos a fuego medio. Se revisa la cocci\'f3
+n, se retira del horno y se sirve caliente.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032961}Esp\'e1rragos al Queso}{
+{\*\bkmkend _Toc86032961}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un kilo de esp\'e1rragos}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  50 g de mantequilla}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  100 g de queso rallado}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  4 huevos}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un chorrito de crema de leche}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de nuez moscada}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Sal y pimienta blanca al gusto}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se pelan los esp\'e1rragos y se van echando en agua fr\'eda, y mientras se hidratan se pone a calentar agua con sal; cuando empiece a hervir se le agregan los esp\'e1
+rragos, se tapa la olla y se deja cocer a fuego vivo durante 35 minutos aproximadamente.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Aparte, se funde la mantequilla y se pone al ba\'f1o Mar\'eda; luego se le a\'f1
+aden las yemas de huevo bien batidas y se mezcla bien. Acto seguido se incorporan el queso rallado, la nuez moscada, la sal y la pimienta y la crema de leche. Remover muy bien hasta que ligue la salsa, retirar del fuego y ba\'f1ar con ella los esp\'e1
+rragos ya cocidos. Servir caliente.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032962}Pastel de Zanahorias}{
+{\*\bkmkend _Toc86032962}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  600 g de zanahorias}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  300 g de queso fresco}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cucharada de cebollino picado}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una ramita de perejil}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Sal y pimienta blanca al gusto}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se lavan las zanahorias, se pelan y se trocean, para ponerlas a cocer en agua con sal; una vez cocidas, se escurren y se pasan por el pasapur\'e9s, y se deja enfriar el pur\'e9
+ de zanahorias a temperatura ambiente.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Pasados unos minutos se a\'f1ade el cebollino y 
+el perejil picado, se incorpora el queso desmigado y se salpimenta al gusto. Se mezcla todo bien y se guarda en un molde de cristal dentro de la nevera, donde permanecer\'e1 3 horas para que cuaje. Se retira de la nevera y se sirve fresco.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032963}Alcachofas Estofadas}{
+{\*\bkmkend _Toc86032963}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  12 alcachofas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cebolla mediana}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un vaso de vino blanco}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un decilitro de aceite de soja}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  3 dientes de ajo}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de nuez moscada}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Sal y pimienta blanca al gusto}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet 
+ Lavar las alcachofas y quitarles las hojas externas. Luego, partirlas a cuartos, para ponerlas a rehogar en el aceite de soja en una cazuela. En cuanto empiecen a cambiar de color se les agregan los dientes de ajo y la cebolla bien picados, y en cuanto e
+st\'e9n bien dorados se vierte el vino, la pizca de nuez moscada, la sal y la pimienta, y se deja cocer a fuego lento durante 10 minutos por lo menos.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Pasado este tiempo se revisa la cocci\'f3n, se a\'f1ade un poco de agua caliente y se deja cocer, siempre a fuego lento, hasta que las alcachofas est\'e9n tiernas. Revisar la cocci\'f3
+n de vez en cuando para que el potaje no se quede seco. Retirar del fuego y servir caliente.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032964}Arroz Vegetal}{
+{\*\bkmkend _Toc86032964}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  400 g de arroz de grano largo}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cebolla}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una zanahoria}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un pimiento verde}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  150 g de champi\'f1ones}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  100 g de guisantes cocidos}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  2 dientes de ajo}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un poco de aceite de soja}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una ramita de perejil}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Sal yodada y pimienta blanca al gusto}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se pone a cocer el arroz en agua hirviendo con sal y un poco de aceite, y mientras tanto se limpian y se pican finamente los ajos, la cebolla, la zanahoria, el pimiento, los champi\'f1ones en l\'e1
+minas y los guisantes enteros, para poner a sofre\'edr todo en una cazuela con aceite de soja.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   Se retira el arroz del fuego y se escurre, para agregarlo al sofrito, salpiment\'e1
+ndolo todo y removiendo bien a fuego vivo durante 4 o 5 minutos. Se retira del fuego, se le espolvorea perejil picado por encima y se sirve caliente.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032965}Arroz Verde Argui\'f1az}{
+{\*\bkmkend _Toc86032965}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  400 g de arroz integral}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cebolla}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  2 dientes de ajo}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una zanahoria}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un pimiento verde}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  100 g de jud\'edas verdes planas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  100 g de jud\'edas verdes redondas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  100 g de guisantes desgranados}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  2 patatas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  100 g de olivas sin hueso}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de piment\'f3n picante}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una pizca de finas hierbas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Sal y pimienta al gusto}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un poco de aceite}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  En una paella se pone a calentar un poco de aceite para rehogar la cebolla y los dientes de ajo rallados, y en cuanto empiecen a dorarse se a\'f1
+ade el arroz, removiendo bien durante un par de minutos hasta que empiece a ponerse cristalino. Entonces se le a\'f1ade agua caliente hasta que cubra el arroz, y se deja cocer a fuego medio.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Se lavan bien las verduras y se trocean, y se ponen a cocer al vapor a fuego vivo hasta que se pongan tiernas, y si se desea se reserva el caldo; entonces se a\'f1ade al arroz que se est\'e1
+ cociendo, se rectifica de sal y pimienta, y se sazona con el piment\'f3n picante y las finas hierbas, y se deja cocer todo a fuego medio durante 20 minutos.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Ir revisando la cocci\'f3n de vez en cuando, a\'f1adiendo agua o caldo vegetal caliente si es necesario (el agua con que se han vaporizado las verduras es ideal), removiendo de vez en cuando para que no se pe
+gue el arroz.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Si queda un poco aguado el arroz, se pone un papel peri\'f3dico encima de la paella para que absorba la humedad y acaben de cocerse el arroz y las verduras.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $}{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032966}Macarrones con Avellanas}{
+{\*\bkmkend _Toc86032966}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\i\lang1034\langfe3082\langnp1034 Ingredientes}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  500 g de macarrones}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  3 zanahorias medianas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una cebolla mediana}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  50 g de avellanas picadas}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un poco de aceite de oliva}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Un chorrito de vino rosado}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  200 g de reques\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Una ramita de perejil}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Sal al gusto}{
+\par }{\lang1034\langfe3082\langnp1034 \emdash  Salsa de soja}{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet  Poner a calentar agua caliente con sal y un chorrito de aceite, y cuando arranque a hervir poner a cocer los macarrones m\'e1s o menos durante 20 minutos, hasta que est\'e9
+n en su punto. Retirar, escurrir y poner en una fuente.}{
+\par }{\lang1034\langfe3082\langnp1034 \bullet   Un poco antes de que acabe la cocci\'f3n de los macarrones, pelar, cortar en rodajas y sofre\'edr las zanahorias; agregar el vino, el reques\'f3
+n, un poco de sal, el perejil picado y unas gotas de salsa de soja, y ligar la salsa a fuego medio, pero sin dejar que hierva. En cuanto est\'e9 ligada, se retira del fuego y se vierte sobre los macarrones. Por \'fa
+ltimo, se espolvorean con las avellanas picadas y se sirven calientes.}{
+\par }\pard \qr \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\lang1034\langfe3082\langnp1034 Costo $
+\par }\pard \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\i\lang1034\langfe3082\langnp1034 
+\par }\pard\plain \s1\qc \li0\ri0\sa240\keepn\nowidctlpar\faauto\outlinelevel0\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\kerning32\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 \page {\*\bkmkstart _Toc86032967}EJEMPLO DE MEN\'da COMPLETO
+{\*\bkmkend _Toc86032967}
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032968}Fondos de alcachofa}{
+{\*\bkmkend _Toc86032968}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 Ingredientes:}{
+\par }{\lang1034\langfe3082\langnp1034 8 alcachofas tiernas de tama\'f1o mediano, 60 g. de mantequilla, 1 lim\'f3n, sal, tomate, aceitunas negras.}{
+\par }{\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n:}{
+\par }{\lang1034\langfe3082\langnp1034 Elimina las hojas externas de las alcachofas. Corta la punta y el tallo. Fr\'f3talas con el lim\'f3n para que no ennegrezcan. Hi\'e9rvelas con agua, sal y jugo de lim\'f3
+n durante unos 10 minutos. Derrite la mantequilla en una cazuela, a\'f1ade las alcachofas y deja cocer a fuego lento unos 25 minutos hasta que doren. Decora con rodajas de tomate y aceitunas negras.
+\par 
+\par }{
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032969}Entrem\'e9s de verduras}{
+{\*\bkmkend _Toc86032969}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 Ingredientes:}{
+\par }{\lang1034\langfe3082\langnp1034 Guisantes, jud\'edas verdes, mayonesa, aceitunas, dados de patata, zanahoria, huevo duro, r\'e1banos, pepinillos en vinagre, sal, pimienta, aceite.}{
+\par }{\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n:}{
+\par }{\lang1034\langfe3082\langnp1034 Hierve las verduras en abundante agua con sal. Esc\'farrelas y procede a montar el plato. Coloca las verduras sin mezclarlas, y a\'f1ade rodajas de huevo duro, pepinillo, aceitunas y r\'e1banos. Acompa\'f1a con mayonesa.}
+{
+\par }{\i\lang1034\langfe3082\langnp1034 
+\par 
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032970}Crema rusa}{{\*\bkmkend _Toc86032970}
+
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 Ingredientes:}{
+\par }{\lang1034\langfe3082\langnp1034 3 pepinos, 3 puerros, 2 huevos duros, 2 cucharaditas de mostaza fuerte, 1 yogur natural, 1 cucharadita de az\'facar, 1 lim\'f3n, sal.}{
+\par }{\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n:}{
+\par }{\lang1034\langfe3082\langnp1034 Pela los pepinos, c\'f3rtalos en rodajas, saz\'f3nalos con sal y d\'e9jalos en un colador 30 minutos. Corta en trozos la parte blanca de los puerros y ponlos en la batidora con 200 cc. de agua, los huevos duros troce
+ados, la mostaza, los pepinos, el yogur, el zumo de lim\'f3n, el az\'facar y un poco de sal. B\'e1telo y vi\'e9rtelo en un recipiente que no sea met\'e1lico. S\'edrvelo muy fr\'edo, con unos cubitos de hielo.
+\par }\pard\plain \s2\ql \li0\ri0\sb240\sa240\keepn\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032971}Macedonia con helado}{
+{\*\bkmkend _Toc86032971}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\lang1034\langfe3082\langnp1034 Ingredientes:}{
+\par }{\lang1034\langfe3082\langnp1034 8 bolas de helado de vainilla, fruta natural (mel\'f3n, fresones, naranja, cerezas, albaricoques), 1 botell\'edn de champ\'e1n, medio vaso de zumo de pi\'f1a, un chorrito de ginebra.}{
+\par }{\lang1034\langfe3082\langnp1034 
+\par Preparaci\'f3n:}{
+\par }{\lang1034\langfe3082\langnp1034 Corta la pulpa del mel\'f3n en forma de bolas o dados y la de los albaricoques y naranjas en trocitos. A\'f1ade los fresones y las cerezas deshuesadas. Pon toda la fruta a macerar en un bol, con el champ\'e1
+n, el zumo de pi\'f1a y la ginebra. D\'e9jala unas horas en el refrigerador. En el momento de servir, a\'f1ade en cada bol individual una bola o dos de helado.}{
+\par }\pard\plain \s1\qc \li0\ri0\sa240\keepn\nowidctlpar\faauto\outlinelevel0\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\kerning32\cgrid\langnp3082\langfenp3082 {\i \page }{\lang1034\langfe3082\langnp1034 {\*\bkmkstart _Toc86032972}MEDIDAS Y PESOS}{
+{\*\bkmkend _Toc86032972}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \cbpat8 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {\cf1\lang1034\langfe3082\langnp1034 Cocinar es pr\'e1ctica, y la saz\'f3
+n y el toque se adquieren con la experiencia, pero no est\'e1 de m\'e1s conocer las medidas exactas cuando nos referimos coloquialmente a un vaso, un pellizco o una cucharada. A continuaci\'f3
+n relacionamos las cantidades usadas en cocina y su equivalencia en gramos (medida de peso, para s\'f3lidos) o en mililitros (medida de capacidad, para l\'edquidos).
+\par 
+\par }{
+\par }{\b\cf1\lang1034\langfe3082\langnp1034 Gramos contenidos en:
+\par }{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Un huevo gordo \tab \tab \tab \tab \tab                                   60 g}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Un tomate mediano \tab \tab \tab \tab \tab                         100 g}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Una patata peque\'f1a  \tab \tab \tab \tab \tab                           90 g}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Una nuez de mantequilla        \tab \tab                                   30 g}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Una manzana                                 \tab \tab                         150 g}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Una rebanada de pan                       \tab \tab \tab \tab \tab 30 g}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Una cebolla mediana                        \tab \tab \tab \tab        150 g 
+\par Una cucharadita (polvo o especies)     \tab \tab \tab \tab       8-10 g 
+\par Una cuchara sopera colmada de:
+\par }{
+\par }{\cf1\lang1046\langfe3082\langnp1046 - Arroz                               \tab \tab \tab \tab        25 g (rasa: 20 g)}{\lang1046\langfe3082\langnp1046 
+\par }{\cf1\lang1046\langfe3082\langnp1046 - Az\'facar                             \tab \tab \tab \tab        35 g (rasa: 30 h) 
+\par - Caf\'e9                                \tab \tab \tab \tab        18 g (rasa: 15 g)}{\lang1046\langfe3082\langnp1046 
+\par }{\cf1\lang1046\langfe3082\langnp1046 - Harina                            \tab \tab \tab \tab        20 g (rasa: 16 g)}{\lang1046\langfe3082\langnp1046 
+\par }{\cf1\lang1046\langfe3082\langnp1046 - Sal gorda                       \tab \tab \tab \tab        25 g (rasa: 20 g)}{\lang1046\langfe3082\langnp1046 
+\par }{\cf1\lang1046\langfe3082\langnp1046 - Sal fina                          \tab \tab \tab \tab        18 g (rasa: 14 g)}{\lang1046\langfe3082\langnp1046 
+\par }{\cf1\lang1034\langfe3082\langnp1034 - Mantequilla                     \tab \tab \tab \tab        50 g (rasa: 40 g)
+\par }{
+\par 
+\par 
+\par }{\b\cf1\lang1034\langfe3082\langnp1034 Mililitros contenidos en:
+\par }{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Un taz\'f3n o bol                                 \tab \tab \tab \tab      400 ml}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Un vaso                                         \tab \tab \tab    \tab      200 ml}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Medio vaso                                     \tab \tab \tab \tab      100 ml}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Un vasito                                       \tab \tab \tab \tab        50 ml}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Un cacillo de servir sopa                  \tab \tab \tab \tab      150 ml}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Una taza normal                            \tab \tab \tab \tab      150 ml}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Una tacita                                       \tab \tab \tab \tab        50 ml}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Una copa de co\'f1ac                          \tab \tab \tab \tab   40-50 ml
+\par Una cuchara sopera (salsa, miel o l\'edquido)   \tab \tab \tab        15 ml
+\par Una cucharadita (salsa, aceite o l\'edquido)                 \tab \tab \tab 5 ml
+\par }{
+\par 
+\par 
+\par }{\b\cf1\lang1034\langfe3082\langnp1034 Otras medidas
+\par }{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Un dedo                                         \tab \tab \tab \tab        15 ml}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Una pizca: \tab \tab \tab \tab    Lo que se puede coger con  dos dedos 
+\par Un pellizco: \tab \tab             Lo que se puede coger con tres dedos}{
+\par }{\b\cf1 
+\par 
+\par 
+\par }\pard\plain \s1\qc \li0\ri0\sa240\keepn\nowidctlpar\faauto\outlinelevel0\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\kerning32\cgrid\langnp3082\langfenp3082 {{\*\bkmkstart _Toc83821293}{\*\bkmkstart _Toc86032973}CANTIDADES POR PERSONA
+{\*\bkmkend _Toc83821293}{\*\bkmkend _Toc86032973}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \cbpat8 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {
+\par }{\cf1\lang1034\langfe3082\langnp1034 Salvo que la receta en cuesti\'f3n indique una cantidad determinada, las cantidades que habitualmente se utilizan para cada comensal son las siguientes:
+\par }{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Arroz para guarnici\'f3n                       \tab \tab \tab       50 g (crudo)}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Arroz para una paella                      \tab \tab \tab \tab     70-70 g}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Carne, limpia y sin hueso                  \tab \tab \tab          125-150 g}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Carne para asados, con hueso           \tab \tab \tab \tab        200 g}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Chuletas y carnes rojas (plancha)      \tab \tab \tab \tab        200 g}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Legumbres                                        \tab \tab               80 g (secas)}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Pollo entero, con hueso                      \tab \tab \tab \tab        350 g}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Pollo deshuesado                                \tab \tab \tab \tab 150-200 g}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Pescado sin espinas                           \tab \tab \tab \tab 175-200 g}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Pasta italiana (plato de sopa)              \tab   \tab     1 cucharada (seca)}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Pasta italiana (plato completo)            \tab \tab \tab      300 g (seca)}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Patatas (guiso)                                  \tab \tab \tab \tab       200 g}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Verduras (guarnici\'f3n)                        \tab \tab \tab   \tab       150 g}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Verduras (plato completo)                   \tab \tab \tab \tab       300 g}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Fruta                                               \tab \tab         1 unidad grande
+\par 
+\par }{
+\par }\pard\plain \s1\qc \li0\ri0\sa240\keepn\nowidctlpar\faauto\outlinelevel0\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\kerning32\cgrid\langnp3082\langfenp3082 {{\*\bkmkstart _Toc83821294}{\*\bkmkstart _Toc86032974}DATOS PARA UNA DIETA EQUILIBRADA
+{\*\bkmkend _Toc83821294}{\*\bkmkend _Toc86032974}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \cbpat8 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {
+\par }{\cf1\lang1034\langfe3082\langnp1034 La dieta equilibrada debe contener:
+\par }{
+\par }{\cf1\lang1046\langfe3082\langnp1046 Prote\'ednas                                        \tab \tab \tab \tab    10-15%}{\lang1046\langfe3082\langnp1046 
+\par }{\cf1\lang1046\langfe3082\langnp1046 Hidratos de carbono                        \tab \tab \tab \tab   50-60 }{\i\cf1\lang1046\langfe3082\langnp1046 %}{\lang1046\langfe3082\langnp1046 
+\par }{\cf1\lang1046\langfe3082\langnp1046 Grasas                                          \tab \tab \tab \tab        25 }{\i\cf1\lang1046\langfe3082\langnp1046 %
+\par }{\lang1046\langfe3082\langnp1046 
+\par }{\cf1\lang1046\langfe3082\langnp1046 Consumo de carne         3-4 veces a la semana (125-150 g cada vez)}{\lang1046\langfe3082\langnp1046 
+\par }{\cf1\lang1046\langfe3082\langnp1046 Consumo de pescado                   3-4 veces a la semana (150-200 g) 
+\par Consumo de huevos                        \tab \tab 1 diario (adulto joven)}{\lang1046\langfe3082\langnp1046 
+\par }\pard \qj \fi720\li4320\ri0\nowidctlpar\faauto\rin0\lin4320\itap0 \cbpat8 {\cf1\lang1046\langfe3082\langnp1046  }{\cf1\lang1034\langfe3082\langnp1034 4 por semana (adulto sano)
+\par \page }{
+\par }\pard\plain \s1\qc \li0\ri0\sa240\keepn\nowidctlpar\faauto\outlinelevel0\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\kerning32\cgrid\langnp3082\langfenp3082 {{\*\bkmkstart _Toc83821295}{\*\bkmkstart _Toc86032975}\'cdNDICE DE ALIMENTOS
+{\*\bkmkend _Toc83821295}{\*\bkmkend _Toc86032975}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \cbpat8 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {
+\par }{\cf1\lang1034\langfe3082\langnp1034 Terminolog\'eda en espa\'f1ol y su equivalencia hispanoamericana.
+\par }{
+\par }{\cf1\lang1034\langfe3082\langnp1034 En atenci\'f3n a nuestros lectores de habla hispanoamericana, junto al nombre espa\'f1ol de los alimentos relacionados (s\'f3lo una selecci\'f3n) incluimos la equivalencia empleada en diversos pa\'ed
+ses hispanoamericanos.
+\par 
+\par }{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Aceituna, oliva }{\cf1\lang1034\langfe3082\langnp1034 = Oliva}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Aguacate }{\cf1\lang1034\langfe3082\langnp1034 = Palta}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Aguja }{\cf1\lang1034\langfe3082\langnp1034 (corte de vacuno o de buey) = Solomo abierto}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Albaricoque }{\cf1\lang1034\langfe3082\langnp1034 = Damasco, chabacano}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Alcaparra }{\cf1\lang1034\langfe3082\langnp1034 = Capara, t\'e1para}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 An\'eds estrellado }{\cf1\lang1034\langfe3082\langnp1034 = Badiana}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Apio = }{\cf1\lang1034\langfe3082\langnp1034 Arrach\'e1, panul, celer\'ed, arrachacha de los Andes}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Arroz integral, arroz con c\'e1scara }{\cf1\lang1034\langfe3082\langnp1034 = Casulla, palay}{\i\cf1\lang1034\langfe3082\langnp1034 
+\par Arroz chino }{\cf1\lang1034\langfe3082\langnp1034 = Chaufa}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Ajonjol\'ed = }{\cf1\lang1034\langfe3082\langnp1034 S\'e9samo}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Mejorana, almoradux = }{\cf1\lang1034\langfe3082\langnp1034 Almoraduj}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Bistec }{\cf1\lang1034\langfe3082\langnp1034 = Bife}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Batata, boniato }{\cf1\lang1034\langfe3082\langnp1034 = Camote, yuca}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Caballa }{\cf1\lang1034\langfe3082\langnp1034 = Carite}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Cacahuete }{\cf1\lang1034\langfe3082\langnp1034 = Cacahuate, man\'ed}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Cadera (corte de vacuno o de buey) }{\cf1\lang1034\langfe3082\langnp1034 = Punta trasera, ganso, muchacho cuadrado.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Calabaza }{\cf1\lang1034\langfe3082\langnp1034 = Zapallo, ayote, auyama, bul\'e9, chiverre}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Callos = }{\cf1\lang1034\langfe3082\langnp1034 Panza}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Cangrejo de r\'edo = }{\cf1\lang1034\langfe3082\langnp1034 Jaiba}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Cebollino }{\cf1\lang1034\langfe3082\langnp1034 = Ceboll\'edn, cebollina}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Crema de \'a1eche }{\cf1\lang1034\langfe3082\langnp1034 = Nata l\'edquida}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Cerdo, puerco, cochino = }{\cf1\lang1034\langfe3082\langnp1034 Cocho, chancho}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Contratapa, culata de contra (corte de vacuno o de buey) = }{\cf1\lang1034\langfe3082\langnp1034 Pulpa negra}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 F\'e9cula }{\cf1\lang1034\langfe3082\langnp1034 = Chu\'f1o}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Filete }{\cf1\lang1034\langfe3082\langnp1034 = Solomo de cuerito}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Fresa, fres\'f3n = }{\cf1\lang1034\langfe3082\langnp1034 Frutilla}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Guisante = }{\cf1\lang1034\langfe3082\langnp1034 Arveja, ch\'edcharo}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Gamba }{\cf1\lang1034\langfe3082\langnp1034 = Camar\'f3n}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Golosina = }{\cf1\lang1034\langfe3082\langnp1034 Antojito (dulce o salado)}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Guayaba = }{\cf1\lang1034\langfe3082\langnp1034 Guayaba, arasa}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Guindilla = }{\cf1\lang1034\langfe3082\langnp1034 Aj\'ed, chile}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Guisante = }{\cf1\lang1034\langfe3082\langnp1034 Ch\'edcharo, alberja, arvejo}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Higo chumbo }{\cf1\lang1034\langfe3082\langnp1034 = Tuna}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Jud\'eda, alubia }{\cf1\lang1034\langfe3082\langnp1034 = Fr\'edjol, frijol, fr\'e9jol, car\'e1ota, poroto}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Jud\'eda o alubia grande = }{\cf1\lang1034\langfe3082\langnp1034 Ayocote}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Jud\'eda verde = }{\cf1\lang1034\langfe3082\langnp1034 Ejote, vainita}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Jugo de pi\'f1a }{\cf1\lang1034\langfe3082\langnp1034 = Garrapi\'f1a}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Langostino = }{\cf1\lang1034\langfe3082\langnp1034 Camar\'f3n grande}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Lomo}{\cf1\lang1034\langfe3082\langnp1034  = Solomo de cuerito}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Ma\'edz }{\cf1\lang1034\langfe3082\langnp1034 = Elote, cholo}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Mazorca de ma\'edz tierno = }{\cf1\lang1034\langfe3082\langnp1034 Choclo}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Mazorca de ma\'edz cocida }{\cf1\lang1034\langfe3082\langnp1034 = Elote}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Mejill\'f3n = }{\cf1\lang1034\langfe3082\langnp1034 Cholga, chorito}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Melocot\'f3n }{\cf1\lang1034\langfe3082\langnp1034 = Durazno}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Merluza = }{\cf1\lang1034\langfe3082\langnp1034 Pescada}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Morcilla = }{\cf1\lang1034\langfe3082\langnp1034 Moronga, chingul\'edn}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Morcillo (corte de vacuno o de buey) = }{\cf1\lang1034\langfe3082\langnp1034 Lagarto}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 N\'edspero = }{\cf1\lang1034\langfe3082\langnp1034 Zapote, chicozapote}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Ostra = }{\cf1\lang1034\langfe3082\langnp1034 Osti\'f3n}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Pajel = }{\cf1\lang1034\langfe3082\langnp1034 Pargo}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 P\'e1mpano, salpa (pescado azul) = }{\cf1\lang1034\langfe3082\langnp1034 Pompano}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Panatela }{\cf1\lang1034\langfe3082\langnp1034 = Chipa}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Patata = }{\cf1\lang1034\langfe3082\langnp1034 Papa}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Pavo }{\cf1\lang1034\langfe3082\langnp1034 = Guajolote}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Perifollo = }{\cf1\lang1034\langfe3082\langnp1034 Cerefolio}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Pimiento }{\cf1\lang1034\langfe3082\langnp1034 = Aj\'ed}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Pimiento picante }{\cf1\lang1034\langfe3082\langnp1034 = Chile, chiltepe, loc\'f3te, aj\'ed picante}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Pina }{\cf1\lang1034\langfe3082\langnp1034 = Anan\'e1, anan\'e1s}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Pl\'e1tano }{\cf1\lang1034\langfe3082\langnp1034 = Banana}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Pl\'e1tano verde }{\cf1\lang1034\langfe3082\langnp1034 = Guineo, cambur}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Plato }{\cf1\lang1034\langfe3082\langnp1034 = Platillo}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Pomelo }{\cf1\lang1034\langfe3082\langnp1034 = Toronja}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Puerro }{\cf1\lang1034\langfe3082\langnp1034 = Ajopuerro}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Redondo (corte de vacuno o de buey) }{\cf1\lang1034\langfe3082\langnp1034 = Muchacho redondo}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Remolacha }{\cf1\lang1034\langfe3082\langnp1034 = Betabel, betarraga}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Romero }{\cf1\lang1034\langfe3082\langnp1034 = Romerito}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Salchich\'f3n }{\cf1\lang1034\langfe3082\langnp1034 = Salam\'edn}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Solomillo (corte de vacuno o de buey) }{\cf1\lang1034\langfe3082\langnp1034 = Lomito}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Tasajo (trozo de carne) }{\cf1\lang1034\langfe3082\langnp1034 = Charque, charqui}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Tomate }{\cf1\lang1034\langfe3082\langnp1034 = Jitomate}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Tomate peque\'f1o }{\cf1\lang1034\langfe3082\langnp1034 = Miltomate}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Vacuno, buey }{\cf1\lang1034\langfe3082\langnp1034 = Res}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Vainilla = }{\cf1\lang1034\langfe3082\langnp1034 Tlilxochitl}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Vieira }{\cf1\lang1034\langfe3082\langnp1034 = Saint Jacques, concha de peregrino
+\par \page }{
+\par }\pard\plain \s1\qc \li0\ri0\sa240\keepn\nowidctlpar\faauto\outlinelevel0\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\kerning32\cgrid\langnp3082\langfenp3082 {{\*\bkmkstart _Toc83821296}{\*\bkmkstart _Toc86032976}GLOSARIO GENERAL HISPANOAMERICANO
+{\*\bkmkend _Toc83821296}{\*\bkmkend _Toc86032976}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \cbpat8 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Array\'e1n: }{\cf1\lang1034\langfe3082\langnp1034 Planta parecida al guayabo, con la cual se hace un famoso dulce.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Acitr\'f3n: }{\cf1\lang1034\langfe3082\langnp1034 Fruto de la biznaga confitado.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Achiote: }{\cf1\lang1034\langfe3082\langnp1034 Semilla de un arbusto mexicano, utilizada como condimento; colorea los alimentos de rojo, como el piment\'f3n. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Aj\'ed: }{\cf1\lang1034\langfe3082\langnp1034 Especie de pimiento. Son dulces o picantes: chile, paprika, trompa de elefante o cola de gallo, chirel isle\'f1o, tabasco. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Ajicero: }{\cf1\lang1034\langfe3082\langnp1034 Encurtido. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Anona, an\'f3n: }{\cf1\lang1034\langfe3082\langnp1034 \'c1rbol de fruto comestible, similar a la chirimoya.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Anticucho: }{\cf1\lang1034\langfe3082\langnp1034 Trozo de h\'edgado o de carne ensartado.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Ar\'e1ndano: }{\cf1\lang1034\langfe3082\langnp1034 Baya de bosque, silvestre.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Ate}{\cf1\lang1034\langfe3082\langnp1034 : Jalea.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Bagre: }{\cf1\lang1034\langfe3082\langnp1034 Pescado de agua dulce, sabroso y de pocas espinas.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Betabel: }{\cf1\lang1034\langfe3082\langnp1034 Remolacha}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Bochachio: }{\cf1\lang1034\langfe3082\langnp1034 Pescado de agua dulce, muy espinoso (existe una variedad de agua salada).}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Boquita: }{\cf1\lang1034\langfe3082\langnp1034 Verdura o manjar tomado antes o despu\'e9s de ingerir licor.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Cachito: Croissant.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Caimito: }{\cf1\lang1034\langfe3082\langnp1034 Fruta carnosa, dulce y refrigerante.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Cambur: }{\cf1\lang1034\langfe3082\langnp1034 Pl\'e1tano verdoso con ligero sabor a manzana.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Carnear: }{\cf1\lang1034\langfe3082\langnp1034 Sacrificar y descuartizar a un animal para obtener su carne.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Carrero: }{\cf1\lang1034\langfe3082\langnp1034 Caf\'e9 carrero, sin az\'facar, amargo.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Casulla: }{\cf1\lang1034\langfe3082\langnp1034 Arroz con su c\'e1scara.}{
+\par }{\i\cf1\lang1036\langfe3082\langnp1036 Charque, charqui: }{\cf1\lang1036\langfe3082\langnp1036 Carne seca. Tasajo.}{\lang1036\langfe3082\langnp1036 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Chay\'f3te: }{\cf1\lang1034\langfe3082\langnp1034 Fruto comestible de esta planta.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Chicha: }{\cf1\lang1034\langfe3082\langnp1034 Bebida  alcoh\'f3lica  de  ma\'edz  fermentado  en agua azucarada.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Chichita: }{\cf1\lang1034\langfe3082\langnp1034 Chichita de Lima: pez\'f3n de la fruta de lima.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Chiringuito: }{\cf1\lang1034\langfe3082\langnp1034 Aguardiente de ca\'f1a, de calidad inferior.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Chingul\'edn: }{\cf1\lang1034\langfe3082\langnp1034 Tripa o morcilla de res.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Delicada: }{\cf1\lang1034\langfe3082\langnp1034 Jalea.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Dona: }{\cf1\lang1034\langfe3082\langnp1034 Bu\'f1uelo.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Gallineta: }{\cf1\lang1034\langfe3082\langnp1034 Gallina de Guinea, chocha.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Gofio: }{\cf1\lang1034\langfe3082\langnp1034 Polvo de ma\'edz tostado y mezclado con az\'facar.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Granizado, granizada: }{\cf1\lang1034\langfe3082\langnp1034 Bebida helada.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Guan\'e1bano: }{\cf1\lang1034\langfe3082\langnp1034 \'c1rbol de fruta carnosa, blanca y agradable sabor; su fruto es la guan\'e1bana.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Guarapo: }{\cf1\lang1034\langfe3082\langnp1034 Jugo de ca\'f1a de az\'facar.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Guaripola: }{\cf1\lang1034\langfe3082\langnp1034 Aguardiente.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Guayabo: }{\cf1\lang1034\langfe3082\langnp1034 \'c1rbol cuyo fruto es la guayaba, del tama\'f1o de   una pera y cuya carne contiene muchas semillas. }{\i\cf1\lang1034\langfe3082\langnp1034 Guindado: }{
+\cf1\lang1034\langfe3082\langnp1034 Bebida de guindas.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Guineo: }{\cf1\lang1034\langfe3082\langnp1034 Pl\'e1tano, en general verde, para comidas saladas. }{\i\cf1\lang1034\langfe3082\langnp1034 Huachinango: }{\cf1\lang1034\langfe3082\langnp1034 
+Pescado blanco, parecido a la dorada. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Inga: }{\cf1\lang1034\langfe3082\langnp1034 \'c1rbol cuyo fruto es azucarado. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Jaiba: }{\cf1\lang1034\langfe3082\langnp1034 Cangrejo de r\'edo.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Jamaica: }{\cf1\lang1034\langfe3082\langnp1034 Bebida refrescante, preparada con la planta del mismo nombre.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Jicomate: }{\cf1\lang1034\langfe3082\langnp1034 Tomate grande y maduro. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Jugo: }{\cf1\lang1034\langfe3082\langnp1034 Zumo.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Lebranche: }{\cf1\lang1034\langfe3082\langnp1034 Pescado muy apreciado. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Leudar, liudar: }{\cf1\lang1034\langfe3082\langnp1034 Fermentar la masa. }{\i\cf1\lang1034\langfe3082\langnp1034 L\'facumo: }{\cf1\lang1034\langfe3082\langnp1034 \'c1rbol peruano frondoso y de frutos comestibles.
+
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Lulo: }{\cf1\lang1034\langfe3082\langnp1034 Planta cuyo fruto, parecido al tomate, sirve para preparar bebidas refrescantes. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Lonche: }{\cf1\lang1034\langfe3082\langnp1034 Lunch.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Manat\'ed: }{\cf1\lang1034\langfe3082\langnp1034 Mam\'edfero de carne comestible, de aguas antillanas  y ciertos r\'edos sudamericanos.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Mandioca:  }{\cf1\lang1034\langfe3082\langnp1034 Arbusto  de cuya  ra\'edz  se extrae almid\'f3n, harina y tapioca.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Mango: }{\cf1\lang1034\langfe3082\langnp1034 \'c1rbol  de  porte  alto y frondoso,  cuyo  fruto, oval, es arom\'e1tico y apreciado. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Manteca: }{\cf1\lang1034\langfe3082\langnp1034 Mantequilla, grasa de animales. }{\i\cf1\lang1034\langfe3082\langnp1034 Mataburro: }{\cf1\lang1034\langfe3082\langnp1034 Aguardiente.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Mezcal: }{\cf1\lang1034\langfe3082\langnp1034 Aguardiente preparado con la planta del mismo nombre.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Mesquite: }{\cf1\lang1034\langfe3082\langnp1034 \'c1rbol de poca altura, de frutos comestibles. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Miltomate: }{\cf1\lang1034\langfe3082\langnp1034 Tomate peque\'f1o.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Mojarrita: }{\cf1\lang1034\langfe3082\langnp1034 Pescado de agua dulce, de carne apreciada. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 \'d1ame: }{\cf1\lang1034\langfe3082\langnp1034 Planta muy popular en el Tr\'f3pico, de ra\'edz comestible, parecida a la batata (como la yuca, pero de diferente sabor). 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Omeleta, omelette: }{\cf1\lang1034\langfe3082\langnp1034 Oblea, tortilla de huevos.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Palay: }{\cf1\lang1034\langfe3082\langnp1034 Arroz con c\'e1scara.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Palta: }{\cf1\lang1034\langfe3082\langnp1034 En Chile y Bolivia, aguacate.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Panqueque }{\cf1\lang1034\langfe3082\langnp1034 (derivado de }{\i\cf1\lang1034\langfe3082\langnp1034 pancake): }{\cf1\lang1034\langfe3082\langnp1034 Especie de bizcocho de diversas preparaciones.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Piscacho: }{\cf1\lang1034\langfe3082\langnp1034 Aguardiente peruano de Pisco.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Pistache: }{\cf1\lang1034\langfe3082\langnp1034 Fruto parecido a la almendra o nuez peque\'f1a, que se come tostado y salado.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Pomarroso: }{\cf1\lang1034\langfe3082\langnp1034 Fruto del  rumbo,  de color rosa y sabor dulce y suave.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Rocoto: }{\cf1\lang1034\langfe3082\langnp1034 Planta y fruto de una especie de aj\'ed grande o guindilla.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Sag\'fa: }{\cf1\lang1034\langfe3082\langnp1034 F\'e9cula nutritiva que se saca del tronco de la planta de este nombre, cuyo palmito tambi\'e9n es comestible.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Sopaipilla: }{\cf1\lang1034\langfe3082\langnp1034 Bu\'f1uelo de miel.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Suchille: }{\cf1\lang1034\langfe3082\langnp1034 Bebida compuesta refrescante.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Tafia: }{\cf1\lang1034\langfe3082\langnp1034 Aguardiente de ca\'f1a.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Tamarindo: }{\cf1\lang1034\langfe3082\langnp1034 \'c1rbol que produce un fruto con el que se prepara un refresco muy sabroso.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Tequila: }{\cf1\lang1034\langfe3082\langnp1034 Bebida alcoh\'f3lica, destilada de un tipo de maguey; su nombre deriva de un pueblo mexicano.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Tortilla: }{\cf1\lang1034\langfe3082\langnp1034 Pan o torta hecha con ma\'edz molido, base de la alimentaci\'f3n del campesino y del ind\'edgena.
+\par \page }{
+\par }\pard\plain \s1\qc \li0\ri0\sa240\keepn\nowidctlpar\faauto\outlinelevel0\rin0\lin0\itap0 \b\f29\fs28\lang3082\langfe3082\kerning32\cgrid\langnp3082\langfenp3082 {{\*\bkmkstart _Toc83821297}{\*\bkmkstart _Toc86032977}GLOSARIO DE COCINA HISPANOAMERICANA
+{\*\bkmkend _Toc83821297}{\*\bkmkend _Toc86032977}
+\par }\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \cbpat8 \f28\fs24\lang3082\langfe3082\cgrid\langnp3082\langfenp3082 {
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Acitronar: }{\cf1\lang1034\langfe3082\langnp1034 Sofre\'edr, fre\'edr sin dorar.}{
+\par }{\cf1\lang1034\langfe3082\langnp1034 Ajiaco: Cocido de varias legumbres y carne, y aj\'ed como componente principal.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Atol o atole: }{\cf1\lang1034\langfe3082\langnp1034 Polenta.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Bud\'edn: }{\cf1\lang1034\langfe3082\langnp1034 Pastel espumoso cocido al ba\'f1o Mar\'eda.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Cald\'faa o calduda: }{\cf1\lang1034\langfe3082\langnp1034 Empanada jugosa de varios ingredientes (huevos, pasas, etc.).}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Cocada: }{\cf1\lang1034\langfe3082\langnp1034 Dulce hecho con el coco rallado; especie de turr\'f3n.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Curar: }{\cf1\lang1034\langfe3082\langnp1034 Hervir las fuentes de greda nuevas, llenadas con leche, hasta que se evapora toda, para guisar bien. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Chancaca: }{\cf1\lang1034\langfe3082\langnp1034 Torta de miel. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Chancay: }{\cf1\lang1034\langfe3082\langnp1034 Bizcocho. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Chilcano: }{\cf1\lang1034\langfe3082\langnp1034 Caldo de pescado. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Chipa: }{\cf1\lang1034\langfe3082\langnp1034 Especie de pan horneado. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Choclo: }{\cf1\lang1034\langfe3082\langnp1034 Guiso hecho con ma\'edz tierno.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Chongo: }{\cf1\lang1034\langfe3082\langnp1034 Dulce de pan, frito en mantequilla y cocido con miel densa.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Choj\'edn: }{\cf1\lang1034\langfe3082\langnp1034 Plato t\'edpico de carne de cerdo, chile y r\'e1banos entre otros ingredientes.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Chu\'f1o: }{\cf1\lang1034\langfe3082\langnp1034 Alimento hecho con f\'e9cula de patata; tambi\'e9n, almid\'f3n de ma\'edz para espesar salsas. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Chupe: }{\cf1\lang1034\langfe3082\langnp1034 Guiso.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Empanizar, apa\'f1ar: }{\cf1\lang1034\langfe3082\langnp1034 Empanar, rebozar con pan rallado. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Enchilada, gorda: }{\cf1\lang1034\langfe3082\langnp1034 Torta de ma\'edz, enrollada y rellena de carne, queso, cebolla, chile y otros ingredientes. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Espumilla: }{\cf1\lang1034\langfe3082\langnp1034 Merengue.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Garrapi\'f1a: }{\cf1\lang1034\langfe3082\langnp1034 Refresco hecho con la corteza de pina. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Guacamole: }{\cf1\lang1034\langfe3082\langnp1034 Ensalada a base de aguacate. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Hallaca o hayaca: }{\cf1\lang1034\langfe3082\langnp1034 Pastel venezolano de Navidad, tipo empanada o tamal, hecho con masa de ma\'edz pilado, sanchonado y molido, guiso de carnes picadas con condimentos y ado
+rnado de huevos, aceitunas, pasas, etc., envuelto en hojas de cambur o de pl\'e1tano, asadas.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Locro: }{\cf1\lang1034\langfe3082\langnp1034 Cocido de ma\'edz, carne, patatas y otros ingredientes. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Masito: }{\cf1\lang1034\langfe3082\langnp1034 Bizcocho.
+\par }\pard \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\i\lang1034\langfe3082\langnp1034 Molcajete: }{\lang1034\langfe3082\langnp1034 Mortero para majar o machacar condimentos. 
+\par }\pard \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \cbpat8 {\i\cf1\lang1034\langfe3082\langnp1034 Mole: }{\cf1\lang1034\langfe3082\langnp1034 Guiso famoso de M\'e9xico, preparado con salsa de chile o aj\'ed y carne de pavo. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Nata}{\cf1\lang1034\langfe3082\langnp1034 : Crema de leche.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Ocopa: }{\cf1\lang1034\langfe3082\langnp1034 Preparado criollo hecho con nueces, ajo, cebolla, aj\'ed, camarones y otros ingredientes. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Panqueque: }{\cf1\lang1034\langfe3082\langnp1034 Bizcocho.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Pachamanca: }{\cf1\lang1034\langfe3082\langnp1034 Carne preparada para barbacoa y condimentada con chile o aj\'ed.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Pipi\'e1n: }{\cf1\lang1034\langfe3082\langnp1034 Guisado de carne a la almendra. 
+\par }\pard \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\i\lang1034\langfe3082\langnp1034 Plat\'f3n: }{\lang1034\langfe3082\langnp1034 Fuente o bandeja para servir los alimentos cocinados.}{
+\par }\pard \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \cbpat8 {\i\cf1\lang1034\langfe3082\langnp1034 Polvo de hornear: }{\cf1\lang1034\langfe3082\langnp1034 Polvo para leudar las tortas y panes r\'e1pidos.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Quesadillo: }{\cf1\lang1034\langfe3082\langnp1034 Tortilla de queso y az\'facar, cocida o frita. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Quesillo: }{\cf1\lang1034\langfe3082\langnp1034 Flan.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Sancocho: }{\cf1\lang1034\langfe3082\langnp1034 Cocido hecho de carne, yuca, pl\'e1tano y otros ingredientes.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Sanchonar: }{\cf1\lang1034\langfe3082\langnp1034 Media cocci\'f3n.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Sofrito: }{\cf1\lang1034\langfe3082\langnp1034 Combinaci\'f3n de ajo, cebolla, pimiento verde y tomate picados, fritos en aceite o manteca, que sirve de base a numerosos guisos. Pueden a\'f1
+adirse otros ingredientes. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Soleta: }{\cf1\lang1034\langfe3082\langnp1034 Melindro o melindre. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Sopaipilla: }{\cf1\lang1034\langfe3082\langnp1034 Bu\'f1uelo frito, con miel. 
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Suchille: }{\cf1\lang1034\langfe3082\langnp1034 Refresco.}{
+\par }{\i\cf1\lang1034\langfe3082\langnp1034 Tamal: }{\cf1\lang1034\langfe3082\langnp1034 Masa de ma\'edz cocida al vapor, con carne y envuelta en hoja de banano o de mazorca.}{
+\par }}
