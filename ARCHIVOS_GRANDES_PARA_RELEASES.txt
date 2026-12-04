@@ -1,0 +1,11 @@
+Estos archivos superan los 100 MB (límite de GitHub) y deben subirse a GitHub Releases
+con el tag 'v1.0-libros-grandes':
+
+- /Users/dan/Downloads/Archivos Gastronómicos/Archivos Gastronómicos 2/Conservas - Conservacion de Alimentos/Oded Schwartz - Conservas.pdf (104.3 MB)
+- /Users/dan/Downloads/Archivos Gastronómicos/Archivos Gastronómicos 3/Cocina de México/Historia gastronomica de la ciudad de Mexico.pdf (192.8 MB)
+- /Users/dan/Downloads/Archivos Gastronómicos/Archivos Gastronómicos 4/Cocina de Asia/El libro esencial de la cocina asiática.pdf (190.5 MB)
+- /Users/dan/Downloads/Archivos Gastronómicos/Archivos Gastronómicos 4/Cocteleria - Bar/Cocteleria - 1000 Cocteles de todo el Mundo - Antonio Primiceli.pdf (100.5 MB)
+- /Users/dan/Downloads/Archivos Gastronómicos/Archivos Gastronómicos 4/Panaderia - Pasteleria - Repostería/Resposteria/Chistophe Flede - Everest - Reposteria.pdf (113.0 MB)
+- /Users/dan/Downloads/Archivos Gastronómicos/Archivos Gastronómicos 5/Alimentacion Sana/el poder medicinal de los alimentos.pdf (139.2 MB)
+- /Users/dan/Downloads/Archivos Gastronómicos/Archivos Gastronómicos 5/Banquetes - Buffet - Menús/Buffet - Modern Buffet Presentation - The Culinary Intitute of America - Carol Mirphy Clyne & Vincent Clyne.pdf (219.7 MB)
+- /Users/dan/Downloads/Archivos Gastronómicos/Archivos Gastronómicos 5/Panaderia - Pasteleria - Repostería/Panaderia/Jeffrey Hamelman - El pan.pdf (147.1 MB)

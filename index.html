@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iBooks — Archivos Gastronómicos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ibooks-device">
+    <!-- Barra superior estilo iBooks clásico -->
+    <header class="ibooks-header">
+      <div class="header-left">
+        <select id="categoryFilter" class="wood-btn" aria-label="Filtrar por categoría">
+          <option value="">Todas las categorías</option>
+        </select>
+      </div>
+      <h1 class="header-title">iBooks</h1>
+      <div class="header-right">
+        <span id="bookCount" class="count-badge" aria-live="polite">0 libros</span>
+      </div>
+    </header>
+
+    <!-- Barra de búsqueda -->
+    <div class="search-bar-container">
+      <form class="search-form" role="search" onsubmit="return false;">
+        <label for="searchInput" class="visually-hidden">Buscar libros, recetas o categorías</label>
+        <div class="search-input-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+            <path fill="currentColor" d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+          </svg>
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="Buscar libro, tema o categoría..."
+            autocomplete="off"
+          >
+          <button type="button" id="clearSearch" class="clear-btn" aria-label="Limpiar búsqueda" hidden>&times;</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Estantería de madera -->
+    <main id="bookshelf" class="bookshelf" aria-label="Estantería de libros">
+      <div class="loading-state">Cargando biblioteca gastronómica...</div>
+    </main>
+
+    <!-- Botón cargar más para rendimiento fluido con 855+ libros -->
+    <div id="loadMoreWrap" class="load-more-wrap" hidden>
+      <button type="button" id="loadMoreBtn" class="wood-btn load-more-btn">Mostrar más libros</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
